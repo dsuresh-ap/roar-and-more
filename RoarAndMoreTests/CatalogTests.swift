@@ -12,7 +12,7 @@ struct CatalogTests {
     private nonisolated static let openLicenses = ["CC0", "CC BY ", "Public domain"]
 
     @Test func everyHabitatHasPlentyOfAnimals() {
-        #expect(Catalog.shared.habitats.count == 10)
+        #expect(Catalog.shared.habitats.count == 11)
         for habitat in Catalog.shared.habitats {
             #expect(habitat.animals.count >= 12, "\(habitat.name) only has \(habitat.animals.count)")
             #expect(habitat.coverAnimals.count == 5, "\(habitat.name) needs five cover animals")
@@ -40,13 +40,23 @@ struct CatalogTests {
         let url = try #require(Bundle.main.url(forResource: animal.id, withExtension: "m4a"))
         let duration = try AVAudioPlayer(contentsOf: url).duration
         #expect((0.4...7).contains(duration), "\(duration) seconds")
-        try check(#require(Credits.shared.sounds[animal.id], "No sound credit"))
+        if let made = Credits.shared.made[animal.id] {
+            #expect(!made.words.isEmpty)
+        } else {
+            try check(#require(Credits.shared.sounds[animal.id], "No sound credit"))
+        }
     }
 
     @Test func creditsMatchWhatShips() {
         let ids = Set(Self.animals.map(\.id))
         #expect(Set(Credits.shared.photos.keys) == ids)
-        #expect(Set(Credits.shared.sounds.keys) == Set(Self.animals.filter(AnimalVoice.hasSound).map(\.id)))
+        #expect(Set(Credits.shared.sounds.keys).union(Credits.shared.made.keys) == Set(Self.animals.filter(AnimalVoice.hasSound).map(\.id)))
+        Credits.shared.sounds.values.forEach(check)
+    }
+
+    @Test func dinosaurCallsAreMarkedAsGuesses() throws {
+        let dinosaurs = try #require(Catalog.shared.habitat("dinosaur")).animals.map(\.id)
+        #expect(Set(Credits.shared.made.filter(\.value.guess).keys) == Set(dinosaurs))
     }
 
     private func check(_ credit: Credit) {

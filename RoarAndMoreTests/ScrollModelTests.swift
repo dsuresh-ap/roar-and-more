@@ -94,7 +94,7 @@ struct PreferencesTests {
 @MainActor
 struct AnimalVoiceTests {
     private let cow = Animal(id: "cow", name: "Cow")
-    private let giraffe = Animal(id: "giraffe", name: "Giraffe")
+    private let rhino = Animal(id: "rhino", name: "Rhinoceros")
 
     @Test func playsTheRecordingThenGoesQuiet() async throws {
         let voice = AnimalVoice()
@@ -116,18 +116,18 @@ struct AnimalVoiceTests {
 
     @Test func animalsWithoutARecordingSayTheirName() {
         let voice = AnimalVoice()
-        voice.prepare([giraffe])
-        voice.press(giraffe, mode: .sound)
-        #expect(voice.activity == .name("giraffe"))
+        voice.prepare([rhino])
+        voice.press(rhino, mode: .sound)
+        #expect(voice.activity == .name("rhino"))
         voice.stop()
     }
 
     @Test func aNewPressReplacesTheOldOne() {
         let voice = AnimalVoice()
-        voice.prepare([cow, giraffe])
+        voice.prepare([cow, rhino])
         voice.press(cow, mode: .sound)
-        voice.press(giraffe, mode: .sound)
-        #expect(voice.activity == .name("giraffe"))
+        voice.press(rhino, mode: .sound)
+        #expect(voice.activity == .name("rhino"))
         voice.press(cow, mode: .sound)
         #expect(voice.activity == .sound("cow"))
         voice.stop()

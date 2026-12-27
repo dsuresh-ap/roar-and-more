@@ -450,6 +450,102 @@
   ]
  },
  {
+  "id": "dinosaur",
+  "name": "Dinosaurs",
+  "animals": [
+   {
+    "id": "t_rex",
+    "name": "T. rex",
+    "scientific": "Tyrannosaurus rex",
+    "vocal": false
+   },
+   {
+    "id": "triceratops",
+    "name": "Triceratops",
+    "scientific": "Triceratops horridus",
+    "vocal": false
+   },
+   {
+    "id": "stegosaurus",
+    "name": "Stegosaurus",
+    "scientific": "Stegosaurus stenops",
+    "vocal": false
+   },
+   {
+    "id": "brachiosaurus",
+    "name": "Brachiosaurus",
+    "scientific": "Brachiosaurus altithorax",
+    "vocal": false
+   },
+   {
+    "id": "ankylosaurus",
+    "name": "Ankylosaurus",
+    "scientific": "Ankylosaurus magniventris",
+    "vocal": false
+   },
+   {
+    "id": "pteranodon",
+    "name": "Pteranodon",
+    "scientific": "Pteranodon longiceps",
+    "vocal": false
+   },
+   {
+    "id": "plesiosaurus",
+    "name": "Plesiosaurus",
+    "scientific": "Plesiosaurus dolichodeirus",
+    "vocal": false
+   },
+   {
+    "id": "deinonychus",
+    "name": "Deinonychus",
+    "scientific": "Deinonychus antirrhopus",
+    "vocal": false
+   },
+   {
+    "id": "edmontosaurus",
+    "name": "Edmontosaurus",
+    "scientific": "Edmontosaurus",
+    "vocal": false
+   },
+   {
+    "id": "pachycephalosaurus",
+    "name": "Pachycephalosaurus",
+    "scientific": "Pachycephalosaurus wyomingensis",
+    "vocal": false
+   },
+   {
+    "id": "allosaurus",
+    "name": "Allosaurus",
+    "scientific": "Allosaurus fragilis",
+    "vocal": false
+   },
+   {
+    "id": "therizinosaurus",
+    "name": "Therizinosaurus",
+    "scientific": "Therizinosaurus cheloniformis",
+    "vocal": false
+   },
+   {
+    "id": "archaeopteryx",
+    "name": "Archaeopteryx",
+    "scientific": "Archaeopteryx lithographica",
+    "vocal": false
+   },
+   {
+    "id": "plateosaurus",
+    "name": "Plateosaurus",
+    "scientific": "Plateosaurus engelhardti",
+    "vocal": false
+   },
+   {
+    "id": "ichthyosaurus",
+    "name": "Ichthyosaurus",
+    "scientific": "Ichthyosaurus communis",
+    "vocal": false
+   }
+  ]
+ },
+ {
   "id": "grassland",
   "name": "Grassland",
   "animals": [

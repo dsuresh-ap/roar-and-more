@@ -18,6 +18,8 @@ M["fern"]=[P("M0 6 C-20 -30 -56 -52 -92 -50 C-72 -30 -40 -10 0 6 Z","motif2"),P(
 M["peak"]=[P("M-128 6 L-15 -140 Q0 -156 15 -140 L128 6 Z","motif"),P("M6 -138 L15 -140 L128 6 L24 6 C34 -40 10 -90 6 -138 Z","motif2"),P("M-15 -140 Q0 -156 15 -140 L44 -103 C34 -98 30 -110 20 -108 C12 -106 8 -90 -2 -94 C-12 -98 -14 -110 -24 -106 C-32 -102 -36 -98 -44 -102 Z","light")]
 M["berg"]=[P("M-84 6 L-62 -52 L-34 -66 L-10 -112 L20 -96 L38 -54 L66 -40 L88 6 Z","light"),P("M-10 -112 L20 -96 L38 -54 L66 -40 L88 6 L18 6 L2 -48 Z","motif")]
 M["bergsmall"]=[P("M-46 6 L-30 -34 L2 -52 L26 -28 L48 6 Z","light"),P("M2 -52 L26 -28 L48 6 L10 6 L-2 -18 Z","motif")]
+M["volcano"]=[C(6,-150,9,"light"),C(21,-158,12,"light"),C(4,-165,7,"light"),P("M-132 6 C-84 -26 -52 -84 -34 -134 Q0 -122 34 -134 C52 -84 84 -26 132 6 Z","motif"),P("M34 -134 C52 -84 84 -26 132 6 L30 6 C40 -40 24 -92 8 -127 Q22 -128 34 -134 Z","motif2"),P("M-34 -134 Q0 -146 34 -134 Q0 -122 -34 -134 Z","accent2"),P("M-20 -129 Q0 -122 20 -129 C24 -112 18 -100 12 -104 C6 -108 6 -88 0 -88 C-6 -88 -4 -108 -11 -106 C-18 -104 -22 -114 -20 -129 Z","accent")]
+M["cycad"]=[R(-11,-46,22,52,7,"trunk"),P("M0 -42 C-20 -70 -50 -72 -70 -54 C-48 -56 -24 -50 0 -42 Z","leafy2"),P("M0 -42 C-10 -80 -34 -96 -58 -94 C-38 -80 -18 -64 0 -42 Z","leafy"),P("M0 -42 C20 -70 50 -72 70 -54 C48 -56 24 -50 0 -42 Z","leafy2"),P("M0 -42 C10 -80 34 -96 58 -94 C38 -80 18 -64 0 -42 Z","leafy"),P("M0 -40 C-14 -74 -10 -100 0 -112 C10 -100 14 -74 0 -40 Z","leafy2")]
 M["saguaro"]=[R(-10,-104,20,110,10,"motif"),R(-40,-74,15,38,7.5,"motif"),R(-40,-50,36,14,7,"motif"),R(26,-90,15,46,7.5,"motif2"),R(4,-58,37,14,7,"motif2"),R(0,-104,10,110,5,"motif2")]
 M["cactus"]=[C(0,-18,22,"motif"),P("M0 -40 C12 -40 22 -30 22 -18 C22 -6 12 4 0 4 C8 -10 8 -28 0 -40 Z","motif2"),C(0,-42,6,"accent")]
 M["rock"]=[P("M-44 6 C-44 -14 -30 -30 -12 -32 C8 -36 34 -26 42 6 Z","motif2")]
@@ -41,14 +43,15 @@ M["coral"]=[R(-6,-58,12,64,6,"accent"),R(-30,-54,11,34,5.5,"accent"),R(-30,-30,3
 M["bubbles"]=[C(0,-20,7,"light"),C(12,-44,4.5,"light"),C(-4,-64,5.5,"light")]
 def B(id,pal,far,near,place):
     return dict(id=id,palette=pal,far=far,near=near,motifs=[dict(motif=m,x=x,scale=s,dy=dy) for m,x,s,dy in place])
-def pal(back,far,front,ink,motif,motif2,light,trunk="#6B5444",accent="#C98A63",accent2="#A86A48"):
-    return dict(back=back,far=far,front=front,ink=ink,motif=motif,motif2=motif2,light=light,trunk=trunk,accent=accent,accent2=accent2)
+def pal(back,far,front,ink,motif,motif2,light,trunk="#6B5444",accent="#C98A63",accent2="#A86A48",**more):
+    return dict(more,back=back,far=far,front=front,ink=ink,motif=motif,motif2=motif2,light=light,trunk=trunk,accent=accent,accent2=accent2)
 # waves: [amplitude, cycles per 420pt period, phase]
 bands=[
 B("ice",pal("#D3E3EC","#E6F0F5","#F3F8FB","#1F4354","#B4CEDD","#A2C0D2","#FFFFFF"),[[5,1,.4],[3,3,1]],[[7,1,2.2],[2,4,0]],[("berg",96,1,8),("bergsmall",214,.9,10),("berg",338,.8,6)]),
 B("mountain",pal("#B9CAD9","#93A9BF","#5B738D","#F6F9FC","#8198B0","#6D859F","#F1F6FA"),[[6,2,.2]],[[9,1,.9],[4,3,2]],[("peak",70,.82,14),("peak",214,1.02,14),("peak",352,.76,14)]),
 B("forest",pal("#B7CFB4","#7DA285","#3C684F","#F4F9F2","#5C8B6C","#4C7A5D","#DDEBD8","#5B4A3C"),[[7,1,1.4],[3,3,.3]],[[8,1,3.6],[3,2,1]],[("pine",44,.98,8),("pine",106,.76,8),("oak",178,1.0,8),("pine",256,1.06,8),("oak",330,.86,8),("pine",396,.8,8)]),
 B("jungle",pal("#8FBFA0","#4C8F75","#1D5748","#F1FAF4","#3B8168","#2D6C57","#CFE8D5","#5A4B38"),[[6,2,.8]],[[9,1,.3],[4,3,1.2]],[("palm",52,.92,8),("fern",140,.78,10),("leaf",208,.78,10),("palm",300,1.0,8),("fern",384,.72,10)]),
+B("dinosaur",pal("#E6CFC4","#BD9A8F","#6F4B49","#FBF3EF","#A98379","#97726A","#F6EAE3","#6E5344","#D9906A","#B8705A",leafy="#7E8C5E",leafy2="#6B784E"),[[6,1,2.1],[3,3,1.4]],[[8,1,5.2],[3,2,.6]],[("cycad",40,.86,8),("volcano",166,.86,12),("cycad",288,1.0,8),("volcano",392,.56,10)]),
 B("grassland",pal("#EFE3B4","#D9C77E","#C0A54A","#362D0E","#9FA152","#87893F","#FBF5DC","#7B6238"),[[5,1,2.6]],[[7,1,4.4],[2,3,.5]],[("acacia",84,1.0,8),("grass",186,.62,8),("acacia",300,.8,8),("grass",386,.7,8)]),
 B("desert",pal("#F3D3B2","#E5B68B","#D69A6B","#43230F","#7F9A74","#6B8762","#FBEBD8","#8A5A3C","#C8685A"),[[12,1,.6]],[[13,1,3.4]],[("saguaro",60,.94,12),("rock",150,.8,8),("cactus",232,.8,6),("saguaro",338,.76,12)]),
 B("farm",pal("#CFE3D6","#B4CC88","#88AB5A","#1E3212","#8DB06A","#7A9E58","#F7F4E8","#6B5444","#B4594A","#8C4338"),[[6,1,5]],[[7,1,1.4],[2,3,2]],[("silo",44,.9,8),("barn",112,.96,8),("fence",222,.8,8),("oak",320,.9,8),("fence",398,.7,8)]),

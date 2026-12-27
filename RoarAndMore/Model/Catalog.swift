@@ -37,9 +37,18 @@ nonisolated struct Credit: Decodable, Sendable {
     let source: String
 }
 
+/// A sound made for the app, for an animal that is quiet or long gone.
+nonisolated struct MadeSound: Decodable, Sendable {
+    let words: String
+    /// True for dinosaurs, whose real voices nobody knows.
+    let guess: Bool
+}
+
 nonisolated struct Credits: Decodable, Sendable {
     let photos: [String: Credit]
+    /// Recordings, including any used inside a made sound.
     let sounds: [String: Credit]
+    let made: [String: MadeSound]
 
     static let shared: Credits = Bundle.main.decode("credits")
 }

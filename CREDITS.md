@@ -1,15 +1,18 @@
 # Credits
 
-Thank you to everyone who shared these photos and recordings.
+Thank you to everyone who shared these photos, drawings and recordings.
 
 ## Photos
 
-Cropped to a square and resized.
+Cropped to a square and resized. The dinosaurs are drawings, set on a plain background.
 
 | Animal | Original | Author | Licence |
 | --- | --- | --- | --- |
 | Alligator | [Alligator mississippiensis (iNaturalist photo 116343680)](https://www.inaturalist.org/photos/116343680) | Melanie Gaddy | CC0 1.0 |
+| Allosaurus | [202009 Allosaurus fragilis (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202009_Allosaurus_fragilis.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Alpaca | [Lama pacos (iNaturalist photo 24171815)](https://www.inaturalist.org/photos/24171815) | Ryan Kurtz | CC BY 4.0 |
+| Ankylosaurus | [202007 Ankylosaurus magniventris (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202007_Ankylosaurus_magniventris.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
+| Archaeopteryx | [202010 Archaeopteryx lithographica (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202010_Archaeopteryx_lithographica.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Arctic fox | [Vulpes lagopus in Iceland (cropped 2)](https://commons.wikimedia.org/wiki/File:Vulpes_lagopus_in_Iceland_%28cropped_2%29.jpg) | Jonatan Pie (unsplash.com/@r3dmax) | CC0 1.0 |
 | Arctic hare | [Arctic Hare (iNaturalist observation 6093364)](https://www.inaturalist.org/observations/6093364) | Tuoichen | CC BY 4.0 |
 | Arctic tern | [Arctic Tern (iNaturalist observation 376358740)](https://www.inaturalist.org/observations/376358740) | tcantrell52 | CC BY 4.0 |
@@ -27,6 +30,7 @@ Cropped to a square and resized.
 | Blackbird | [Turdus merula (iNaturalist photo 186757250)](https://www.inaturalist.org/photos/186757250) | Codrin Bucur | CC BY 4.0 |
 | Blue jay | [Blue Jay (iNaturalist observation 159550857)](https://www.inaturalist.org/observations/159550857) | Andy Wilson | CC0 1.0 |
 | Blue whale | [CINMS blue whales (48765952588)](https://commons.wikimedia.org/wiki/File:CINMS_blue_whales_%2848765952588%29.jpg) | National Marine Sanctuaries | Public domain |
+| Brachiosaurus | [202009 Brachiosaurus altithorax (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202009_Brachiosaurus_altithorax.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Brown bear | [Kamchatka Brown Bear (iNaturalist observation 223421173)](https://www.inaturalist.org/observations/223421173) | Валерия Ковалева | CC BY 4.0 |
 | Buffalo | [Cape Buffalo (iNaturalist observation 103240294)](https://www.inaturalist.org/observations/103240294) | Christiaan Viljoen | CC BY 4.0 |
 | Bullfrog | [Lithobates catesbeianus (iNaturalist photo 32120510)](https://www.inaturalist.org/photos/32120510) | Clifton Ladd, C.W.B. | CC BY 4.0 |
@@ -56,12 +60,14 @@ Cropped to a square and resized.
 | Crowned crane | [Gray Crowned-Crane (iNaturalist observation 3931329)](https://www.inaturalist.org/observations/3931329) | kkacheltje | CC0 1.0 |
 | Cuckoo | [Common Cuckoo (iNaturalist observation 141136764)](https://www.inaturalist.org/observations/141136764) | Юрий Носков | CC0 1.0 |
 | Deer | [Red Deer (iNaturalist observation 64532082)](https://www.inaturalist.org/observations/64532082) | Andrew Melton | CC BY 4.0 |
+| Deinonychus | [202005 Deinonychus antirrhopus (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202005_Deinonychus_antirrhopus.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Dingo | [Canis familiaris dingo (iNaturalist photo 473293340)](https://www.inaturalist.org/photos/473293340) | jonathon love | CC BY 4.0 |
 | Dog | [Callie the golden retriever puppy](https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg) | MichaelMcPhee | CC BY 3.0 |
 | Dolphin | [Anim1069 - Flickr - NOAA Photo Library (cropped)](https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library_%28cropped%29.jpg) | NOAA Photo Library | Public domain |
 | Donkey | [Equus asinus (iNaturalist photo 266668199)](https://www.inaturalist.org/photos/266668199) | Angela Marie | CC BY 4.0 |
 | Dragonfly | [Pachydiplax longipennis (iNaturalist photo 76010383)](https://www.inaturalist.org/photos/76010383) | Shawn Taylor | CC BY 4.0 |
 | Duck | [Anas platyrhynchos domesticus (iNaturalist photo 168446300)](https://www.inaturalist.org/photos/168446300) | James M. Maley | CC BY 4.0 |
+| Edmontosaurus | [202002 Edmontosaurus (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202002_Edmontosaurus.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Elephant | [African Savanna Elephant (iNaturalist observation 258857871)](https://www.inaturalist.org/observations/258857871) | Skjold Søndergaard | CC BY 4.0 |
 | Emperor penguin | [Emperor Penguin (iNaturalist observation 417326190)](https://www.inaturalist.org/observations/417326190) | steve b | CC0 1.0 |
 | Emu | [Dromaius novaehollandiae (iNaturalist photo 486415509)](https://www.inaturalist.org/photos/486415509) | Donald Davesne | CC BY 4.0 |
@@ -98,6 +104,7 @@ Cropped to a square and resized.
 | Husky | [Siberian Husky piebald](https://commons.wikimedia.org/wiki/File:Siberian_Husky_piebald.jpg) | Flickr user abkfenris | CC BY 2.0 |
 | Hyena | [Spotted Hyena (iNaturalist observation 208631970)](https://www.inaturalist.org/observations/208631970) | Sunny Zhang 张迎新 | CC0 1.0 |
 | Ibex | [Alpine Ibex (iNaturalist observation 148599410)](https://www.inaturalist.org/observations/148599410) | Philipp Pavelka | CC BY 4.0 |
+| Ichthyosaurus | [202006 Ichthyosaurus communis (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202006_Ichthyosaurus_communis.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Iguana | [Green Iguana (iNaturalist observation 86489122)](https://www.inaturalist.org/observations/86489122) | Eridan Xharahi | CC BY 4.0 |
 | Jackrabbit | [Lepus californicus (iNaturalist photo 60034951)](https://www.inaturalist.org/photos/60034951) | Christoph Moning | CC BY 4.0 |
 | Jaguar | [Jaguar (iNaturalist observation 144990093)](https://www.inaturalist.org/observations/144990093) | Thomas Galewski | CC BY 4.0 |
@@ -136,17 +143,21 @@ Cropped to a square and resized.
 | Oryx | [Oryx gazella (iNaturalist photo 563200754)](https://www.inaturalist.org/photos/563200754) | Darren Obbard | CC BY 4.0 |
 | Ostrich | [Common Ostrich (iNaturalist observation 35215841)](https://www.inaturalist.org/observations/35215841) | Andrew Allen | CC BY 4.0 |
 | Owl | [Tawny Owl (iNaturalist observation 357263774)](https://www.inaturalist.org/observations/357263774) | Donald Davesne | CC BY 4.0 |
+| Pachycephalosaurus | [202004 Pachycephalosaurus wyomingensis (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202004_Pachycephalosaurus_wyomingensis.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Parakeet | [Psittacula krameri (iNaturalist photo 173345167)](https://www.inaturalist.org/photos/173345167) | Dean Hester | CC BY 4.0 |
 | Peacock | [Pavo cristatus (iNaturalist photo 92415374)](https://www.inaturalist.org/photos/92415374) | Christoph Moning | CC BY 4.0 |
 | Pelican | [Pelecanus occidentalis (iNaturalist photo 105515190)](https://www.inaturalist.org/photos/105515190) | Tom Gulya | CC0 1.0 |
 | Pig | [Sus scrofa domesticus (iNaturalist photo 267631414)](https://www.inaturalist.org/photos/267631414) | Steven Lek | Public domain |
 | Pigeon | [Columba livia domestica (iNaturalist photo 306593772)](https://www.inaturalist.org/photos/306593772) | Irene | CC0 1.0 |
 | Pika | [American Pika (iNaturalist observation 306915514)](https://www.inaturalist.org/observations/306915514) | Parker James Lloyd | CC BY 4.0 |
+| Plateosaurus | [202010 Plateosaurus engelhardti (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202010_Plateosaurus_engelhardti.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Platypus | [Ornithorhynchus anatinus (iNaturalist photo 628798628)](https://www.inaturalist.org/photos/628798628) | Max Tibby | CC0 1.0 |
+| Plesiosaurus | [202006 Plesiosaurus dolichodeirus (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202006_Plesiosaurus_dolichodeirus.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Polar bear | [Polar Bear (iNaturalist observation 22643257)](https://www.inaturalist.org/observations/22643257) | J Straka | CC BY 4.0 |
 | Porcupine | [North American Porcupine (iNaturalist observation 48257102)](https://www.inaturalist.org/observations/48257102) | Robert McLeod | CC0 1.0 |
 | Prairie dog | [Black-tailed Prairie Dog (iNaturalist observation 71395884)](https://www.inaturalist.org/observations/71395884) | Sydney Dragon | CC BY 4.0 |
 | Ptarmigan | [Svalbard rock ptarmigan (iNaturalist observation 116469190)](https://www.inaturalist.org/observations/116469190) | Jay Pruett | CC BY 4.0 |
+| Pteranodon | [202009 Pteranodon longiceps (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202009_Pteranodon_longiceps.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Pufferfish | [Arothron nigropunctatus (iNaturalist photo 319726206)](https://www.inaturalist.org/photos/319726206) | Igor Balashov | CC BY 4.0 |
 | Puffin | [Atlantic Puffin (iNaturalist observation 188402991)](https://www.inaturalist.org/observations/188402991) | nbasargin | CC BY 4.0 |
 | Rabbit | [Oryctolagus cuniculus (iNaturalist photo 214613218)](https://www.inaturalist.org/photos/214613218) | Yves Bas | CC BY 4.0 |
@@ -181,13 +192,17 @@ Cropped to a square and resized.
 | Squirrel | [Eurasian Red Squirrel (iNaturalist observation 202286710)](https://www.inaturalist.org/observations/202286710) | Stephan Mende | CC BY 4.0 |
 | Starfish | [Asterias rubens (iNaturalist photo 261432691)](https://www.inaturalist.org/photos/261432691) | Darren Obbard | CC BY 4.0 |
 | Starling | [Sturnus vulgaris vulgaris (iNaturalist photo 118675313)](https://www.inaturalist.org/photos/118675313) | egorbirder | CC BY 4.0 |
+| Stegosaurus | [202009 Stegosaurus stenops (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202009_Stegosaurus_stenops.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Swan | [Cygnus olor (iNaturalist photo 456025125)](https://www.inaturalist.org/photos/456025125) | Andy Wilson | CC0 1.0 |
+| T. rex | [202007 Tyrannosaurus rex (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202007_Tyrannosaurus_rex.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Tapir | [South American Tapir (iNaturalist observation 69177737)](https://www.inaturalist.org/observations/69177737) | Lauren Gillett | CC0 1.0 |
+| Therizinosaurus | [202007 Therizinosaurus cheloniformis (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202007_Therizinosaurus_cheloniformis.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Tiger | [Bengal Tiger (iNaturalist observation 368498398)](https://www.inaturalist.org/observations/368498398) | wilmotsenaratne | CC0 1.0 |
 | Toad | [Bufo bufo (iNaturalist photo 697018367)](https://www.inaturalist.org/photos/697018367) | Leonardo Ancillotto | CC BY 4.0 |
 | Tortoise | [Gopherus agassizii (iNaturalist photo 66225947)](https://www.inaturalist.org/photos/66225947) | Joey Santore | CC BY 4.0 |
 | Toucan | [Toco Toucan (iNaturalist observation 324242506)](https://www.inaturalist.org/observations/324242506) | Lindolfo Souto | CC BY 4.0 |
 | Tree frog | [Red-eyed Tree Frog (iNaturalist observation 167258822)](https://www.inaturalist.org/observations/167258822) | Luke Padon | CC BY 4.0 |
+| Triceratops | [202007 Triceratops horridus (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202007_Triceratops_horridus.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
 | Trumpeter swan | [Cygnus buccinator (iNaturalist photo 185380749)](https://www.inaturalist.org/photos/185380749) | Alexis Williams | CC BY 4.0 |
 | Turkey | [Meleagris gallopavo (iNaturalist photo 264513664)](https://www.inaturalist.org/photos/264513664) | kirk gardner | CC BY 4.0 |
 | Turtle | [Chrysemys picta marginata (iNaturalist photo 87657032)](https://www.inaturalist.org/photos/87657032) | Glenn Berry | CC0 1.0 |
@@ -204,7 +219,7 @@ Cropped to a square and resized.
 
 ## Recordings
 
-Trimmed, filtered and evened out in volume. A few join short excerpts from the same recording. The blue whale is sped up ten times, because its real voice is too deep for people to hear.
+Trimmed, filtered and evened out in volume. A few join short excerpts from the same recording. The blue whale is sped up ten times, because its real voice is too deep for people to hear. A few are a close relative of the animal in the photo: the elephant is an Asian elephant, the black bear is Asian black bear cubs, and the vulture is a Rüppell's vulture. The swan is the sound of its wings.
 
 | Animal | Original | Author | Licence |
 | --- | --- | --- | --- |
@@ -216,6 +231,7 @@ Trimmed, filtered and evened out in volume. A few join short excerpts from the s
 | Beaver | [Castor canadensis, iNaturalist observation 102896015 (sound 336772)](https://www.inaturalist.org/observations/102896015) | Richard Littauer | CC BY 4.0 |
 | Bighorn sheep | [Bighorn sheep, Zion National Park](https://www.nps.gov/subjects/sound/clips.htm) | NPS Natural Sounds & Night Skies Division | Public domain |
 | Bison | [Bison, Yellowstone National Park](https://www.nps.gov/subjects/sound/sounds-bison.htm) | National Park Service | Public domain |
+| Black bear | [Vocal repertoire of Asiatic Black Bear (Ursus thibetanus) cubs, sm9405](https://tandf.figshare.com/articles/dataset/Vocal_repertoire_of_Asiatic_Black_Bear_i_Ursus_i_i_thibetanus_i_cubs/825725) | Liya Pokrovskaya | CC BY 4.0 |
 | Blackbird | [Turdus merula, iNaturalist observation 55192031 (sound 127044)](https://www.inaturalist.org/observations/55192031) | Damiano Oldoni | CC0 1.0 |
 | Blue jay | [Cyanocitta cristata, iNaturalist observation 403279990 (sound 2172040)](https://www.inaturalist.org/observations/403279990) | Jennifer Rycenga | CC BY 4.0 |
 | Blue whale | [etpb3_10xc-BlueWhaleSouthPacific-10x (S. Pacific blue whale call - PMEL Acoustics Program)](https://archive.org/details/noaa-pmel-acoustics-etpb3-10xc-bluewhalesouthpacific-10x) | NOAA PMEL Acoustics Program | Public domain |
@@ -253,6 +269,7 @@ Trimmed, filtered and evened out in volume. A few join short excerpts from the s
 | Gecko | [Hemidactylus frenatus, iNaturalist observation 113926508 (sound 413352)](https://www.inaturalist.org/observations/113926508) | Richard Fuller | CC0 1.0 |
 | Giant panda | [Influence of season and social context on male giant panda (Ailuropoda melanoleuca) vocal behaviour (pone.0225772.s001.wav)](https://plos.figshare.com/articles/dataset/Influence_of_season_and_social_context_on_male_giant_panda_i_Ailuropoda_melanoleuca_i_vocal_behaviour/11226710) | Benjamin D. Charlton, Megan A. Owen, Xiaoping Zhou, Hemin Zhang, Ronald R. Swaisgood | CC BY 4.0 |
 | Gibbon | [Hylobates lar, iNaturalist observation 268522943 (sound 1360837)](https://www.inaturalist.org/observations/268522943) | Ashwin Viswanathan | CC BY 4.0 |
+| Giraffe | [Audio S1, Hiss and snort call types of wild-living giraffes](https://springernature.figshare.com/articles/media/MOESM1_of_Hiss_and_snort_call_types_of_wild-living_giraffes_Giraffa_camelopardalis_acoustic_structure_and_context/5771502) | Elena Volodina, Ilya Volodin, Elena Chelysheva, Roland Frey | CC BY 4.0 |
 | Goat | [ANMLFarm_Billy Goat calls_CS_USC (SSE Library: ANIMALS)](https://archive.org/details/SSE_Library_ANIMALS) | USC Cinema / Sunset Editorial sound effects collection (preserved by Craig Smith) | CC0 1.0 |
 | Golden eagle | [Aquila chrysaetos, iNaturalist observation 132349138 (sound 526707)](https://www.inaturalist.org/observations/132349138) | LJ Moore-McClelland | CC BY 4.0 |
 | Goose | [Geese Honking (loud).ogg](https://commons.wikimedia.org/wiki/File:Geese_Honking_%28loud%29.ogg) | U.S. Fish and Wildlife Service | Public domain |
@@ -273,6 +290,7 @@ Trimmed, filtered and evened out in volume. A few join short excerpts from the s
 | Husky | [4FC6+C6 Malton, UK - dog walker ... husky ... howling ... (radio aporee)](https://archive.org/details/aporee_59422_68188) | david m | CC BY 3.0 |
 | Hyena | [Crocuta crocuta, iNaturalist observation 414855903 (sound 2229970)](https://www.inaturalist.org/observations/414855903) | i_c_riddell | CC BY 4.0 |
 | Ibex | [Capra ibex, iNaturalist observation 229027580 (sound 1130820)](https://www.inaturalist.org/observations/229027580) | Valentin Moser | CC BY 4.0 |
+| Javelina | [Pecari tajacu, iNaturalist sound 1328655](https://www.inaturalist.org/sounds/1328655) | Rodolfo Salinas Villarreal | CC BY 4.0 |
 | King penguin | [Aptenodytes patagonicus, iNaturalist observation 107786503 (sound 364458)](https://www.inaturalist.org/observations/107786503) | steve b | CC0 1.0 |
 | Kingfisher | [Alcedo atthis, iNaturalist observation 64785851 (sound 148439)](https://www.inaturalist.org/observations/64785851) | Jeremy Barker | CC BY 4.0 |
 | Koala | [Movie S1 - Perception of Male Caller Identity in Koalas (Phascolarctos cinereus): Acoustic Analysis and Playback Experiments (Movie_S1.mov)](https://plos.figshare.com/articles/media/Perception_of_Male_Caller_Identity_in_Koalas_Phascolarctos_cinereus_Acoustic_Analysis_and_Playback_Experiments/136520) | Benjamin D. Charlton, William A. H. Ellis, Allan J. McKinnon, Jacqui Brumm, Karen Nilsson, W. Tecumseh Fitch | CC BY 4.0 |
@@ -304,6 +322,7 @@ Trimmed, filtered and evened out in volume. A few join short excerpts from the s
 | Raccoon | [Procyon lotor, iNaturalist observation 43169951 (sound 89022)](https://www.inaturalist.org/observations/43169951) | Thomas Koffel | CC BY 4.0 |
 | Rattlesnake | [Rattlesnake.ogg](https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg) | U.S. Fish and Wildlife Service | Public domain |
 | Raven | [Common Raven, Yellowstone Sound Library](https://www.nps.gov/yell/learn/photosmultimedia/sounds-raven.htm) | NPS / David Restivo | Public domain |
+| Red panda | [Video 6, Vocal repertoire of adult captive red pandas](https://brill.figshare.com/articles/dataset/Vocal_repertoire_of_adult_captive_red_pandas_Ailurus_fulgens_/3145855) | Dandan Cao, Hong Zhou, Wei Wei, Miaowen Lei, Shibin Yuan, Dunwu Qi, Zejun Zhang | CC BY 4.0 |
 | River otter | [Lontra canadensis, iNaturalist observation 334674995 (sound 1740890)](https://www.inaturalist.org/observations/334674995) | Konshau Duman | CC BY 4.0 |
 | Roadrunner | [Geococcyx californianus, iNaturalist observation 271560104 (sound 1383367)](https://www.inaturalist.org/observations/271560104) | Terry Johnson | CC0 1.0 |
 | Robin | [Turdus migratorius, iNaturalist observation 42959034 (sound 73392)](https://www.inaturalist.org/observations/42959034) | feralbeetle | CC BY 4.0 |
@@ -315,11 +334,13 @@ Trimmed, filtered and evened out in volume. A few join short excerpts from the s
 | Sperm whale | [Sperm Whale Normal Clicks.ogg](https://commons.wikimedia.org/wiki/File:Sperm_Whale_Normal_Clicks.ogg) | National Oceanic and Atmospheric Administration (NOAA) | Public domain |
 | Squirrel | [Sciurus vulgaris, iNaturalist observation 313495387 (sound 1634465)](https://www.inaturalist.org/observations/313495387) | Alejandro Rodríguez Zapata | CC BY 4.0 |
 | Starling | [Sturnus vulgaris, iNaturalist observation 269169812 (sound 1364959)](https://www.inaturalist.org/observations/269169812) | Andrew Skotnicki | CC BY 4.0 |
+| Swan | [Cygnus olor, iNaturalist sound 1329989](https://www.inaturalist.org/sounds/1329989) | Andrejus Gaidamavičius | CC BY 4.0 |
 | Tiger | [Quantitative analysis of vocalizations of captive Sumatran tigers (Panthera tigris sumatrae) (tbio_a_1272003_sm1557.wav)](https://tandf.figshare.com/articles/dataset/Quantitative_analysis_of_vocalizations_of_captive_Sumatran_tigers_i_Panthera_tigris_sumatrae_i_/4738078) | Shanna J. Rose, Drew Allen, Dan Noble, Jennifer A. Clarke | CC BY 4.0 |
 | Toad | [Bufo bufo, iNaturalist observation 153947064 (sound 635942)](https://www.inaturalist.org/observations/153947064) | Leonardo Rapisarda | CC BY 4.0 |
 | Toucan | [Ramphastos toco, iNaturalist observation 103837635 (sound 341156)](https://www.inaturalist.org/observations/103837635) | preinzi | CC0 1.0 |
 | Trumpeter swan | [Cygnus buccinator, iNaturalist observation 71679932 (sound 174754)](https://www.inaturalist.org/observations/71679932) | Mary Krieger | CC BY 4.0 |
 | Turkey | [Meleagris gallopavo, iNaturalist observation 268833566 (sound 1363260)](https://www.inaturalist.org/observations/268833566) | William J. Deml | CC BY 4.0 |
+| Vulture | [Audio S15, data from: The complex, graded vocal repertoire of the social Rüppell's vulture](https://zenodo.org/records/20928812) | Connor Proudfoot, Charissa N. Brons, Maarten W. A. Vis, Anne Marijke Schel, Eva S. J. van Dijk, Jorg Massen | CC BY 4.0 |
 | Walrus | [Walruses hauled out, northwest coast of Alaska](https://www.usgs.gov/media/audio/walruses-hauled-out-northwest-coast-alaska-1) | U.S. Geological Survey, Alaska Science Center | Public domain |
 | Water buffalo | [Bubalus bubalis, iNaturalist observation 249871642 (sound 1241617)](https://www.inaturalist.org/observations/249871642) | Ashwin A | CC BY 4.0 |
 | Wild boar | [Sus scrofa, iNaturalist observation 421194802 (sound 2267211)](https://www.inaturalist.org/observations/421194802) | Yves Bas | CC BY 4.0 |
@@ -327,3 +348,63 @@ Trimmed, filtered and evened out in volume. A few join short excerpts from the s
 | Wolf | [Chorus of Wolves, Yellowstone Sound Library](https://www.nps.gov/yell/learn/photosmultimedia/sounds-wolves.htm) | NPS & MSU Acoustic Atlas / Jennifer Jerrett | Public domain |
 | Woodpecker | [Dendrocopos major, iNaturalist observation 109054490 (sound 375171)](https://www.inaturalist.org/observations/109054490) | Markus Krieger | CC BY 4.0 |
 | Zebra | [Data from: Vocalizations in the plains zebra (Equus quagga)](https://zenodo.org/records/12200413) | Bing Xie, Virgile Daunay, Troels Petersen, Elodie Briefer | CC0 1.0 |
+
+## Sounds made for this app
+
+These animals are quiet, so they have a gentle sound from the place they live. It is not their voice. The water in the sea and pond sounds is from [Waves](https://commons.wikimedia.org/wiki/File:Waves.ogg) by Dsw4, in the public domain.
+
+| Animal | Sound |
+| --- | --- |
+| Arctic hare | Hops in soft snow |
+| Bearded dragon | A quick scurry over sand |
+| Butterfly | Soft, fluttering wings |
+| Chameleon | A branch swaying, leaf by leaf |
+| Clownfish | Tiny bubbles and lapping water |
+| Condor | Great wings in the wind |
+| Crab | Tiny feet tapping by the waves |
+| Dragonfly | Thin wings over a pond |
+| Gila monster | A slow shuffle through sand |
+| Hermit crab | A shell knocking on pebbles |
+| Iguana | Claws climbing on bark |
+| Jackrabbit | Soft, quick hops |
+| Jellyfish | Slow, soft pulses of water |
+| Ladybug | A tiny whirr of wings |
+| Lobster | Slow claw clicks under the water |
+| Manta ray | A wide, gliding swell |
+| Mountain goat | Hooves stepping on rock |
+| Octopus | A squirt of water and wobbly bubbles |
+| Oryx | Hooves walking on hard ground |
+| Pelican | Big wings, then feet on the water |
+| Platypus | A small splash and bubbles |
+| Pufferfish | A rush of bubbles, puffing up |
+| Rabbit | Nibbling, then two soft hops |
+| Salamander | Wet little footsteps by a stream |
+| Scorpion | Tiny feet on dry sand |
+| Sea turtle | Slow paddling through water |
+| Seahorse | Small bubbles, going up |
+| Shark | A long, slow swell of water |
+| Snail | Leaves rustling, very slowly |
+| Squid | Three quick squirts of water |
+| Starfish | Little waves on the shore |
+| Tortoise | Slow, heavy steps in dry grass |
+| Turtle | A plop into the pond |
+
+Nobody knows what dinosaurs sounded like. These calls are made up, and soft on purpose.
+
+| Animal | Sound |
+| --- | --- |
+| Allosaurus | A slow, growly breath |
+| Ankylosaurus | A grumble and a thump |
+| Archaeopteryx | A small, chattering song |
+| Brachiosaurus | A long call, like a faraway horn |
+| Deinonychus | Quiet chirps and a purr |
+| Edmontosaurus | A hollow, trumpeting call |
+| Ichthyosaurus | Clicks, bubbles and a gentle whistle |
+| Pachycephalosaurus | Three short honks |
+| Plateosaurus | A sleepy hum |
+| Plesiosaurus | A hum under the water |
+| Pteranodon | A creaky call and a wing beat |
+| Stegosaurus | A slow, humming moo |
+| T. rex | A deep, closed-mouth rumble |
+| Therizinosaurus | A soft double coo |
+| Triceratops | A low grunt and a huff |

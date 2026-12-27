@@ -6,8 +6,8 @@ final class RoarAndMoreUITests: XCTestCase {
 
     /// Every habitat, top to bottom, with an animal near the top of its grid.
     private static let habitats = [
-        ("ice", "polar_bear"), ("mountain", "snow_leopard"), ("forest", "owl"), ("jungle", "tiger"), ("grassland", "lion"),
-        ("desert", "camel"), ("farm", "cow"), ("city", "dog"), ("wetland", "frog"), ("ocean", "dolphin"),
+        ("ice", "polar_bear"), ("mountain", "snow_leopard"), ("forest", "owl"), ("jungle", "tiger"),
+        ("dinosaur", "t_rex"), ("grassland", "lion"), ("desert", "camel"), ("farm", "cow"), ("city", "dog"), ("wetland", "frog"), ("ocean", "dolphin"),
     ]
 
     /// Starts the app fresh. Every test calls this first.
@@ -133,9 +133,9 @@ final class RoarAndMoreUITests: XCTestCase {
     @MainActor func testAnimalWithoutARecordingSaysItsName() {
         launch()
         openHabitat("grassland")
-        let giraffe = find("animal-giraffe")
-        press(giraffe)
-        wait(for: giraffe, status: "Saying name")
+        let rhino = find("animal-rhino")
+        press(rhino)
+        wait(for: rhino, status: "Saying name")
     }
 
     @MainActor func testGridScrollsToTheLastAnimal() {

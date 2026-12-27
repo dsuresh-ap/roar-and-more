@@ -337,6 +337,79 @@
    ]
   },
   {
+   "id": "dinosaur",
+   "name": "Dinosaurs",
+   "cover": [
+    "triceratops",
+    "stegosaurus",
+    "brachiosaurus",
+    "t_rex",
+    "ankylosaurus"
+   ],
+   "animals": [
+    {
+     "id": "t_rex",
+     "name": "T. rex"
+    },
+    {
+     "id": "triceratops",
+     "name": "Triceratops"
+    },
+    {
+     "id": "stegosaurus",
+     "name": "Stegosaurus"
+    },
+    {
+     "id": "brachiosaurus",
+     "name": "Brachiosaurus"
+    },
+    {
+     "id": "ankylosaurus",
+     "name": "Ankylosaurus"
+    },
+    {
+     "id": "pteranodon",
+     "name": "Pteranodon"
+    },
+    {
+     "id": "plesiosaurus",
+     "name": "Plesiosaurus"
+    },
+    {
+     "id": "deinonychus",
+     "name": "Deinonychus"
+    },
+    {
+     "id": "edmontosaurus",
+     "name": "Edmontosaurus"
+    },
+    {
+     "id": "pachycephalosaurus",
+     "name": "Pachycephalosaurus"
+    },
+    {
+     "id": "allosaurus",
+     "name": "Allosaurus"
+    },
+    {
+     "id": "therizinosaurus",
+     "name": "Therizinosaurus"
+    },
+    {
+     "id": "archaeopteryx",
+     "name": "Archaeopteryx"
+    },
+    {
+     "id": "plateosaurus",
+     "name": "Plateosaurus"
+    },
+    {
+     "id": "ichthyosaurus",
+     "name": "Ichthyosaurus"
+    }
+   ]
+  },
+  {
    "id": "grassland",
    "name": "Grassland",
    "cover": [

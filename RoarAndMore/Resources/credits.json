@@ -1,4 +1,198 @@
 {
+ "made": {
+  "allosaurus": {
+   "guess": true,
+   "words": "a slow, growly breath"
+  },
+  "ankylosaurus": {
+   "guess": true,
+   "words": "a grumble and a thump"
+  },
+  "archaeopteryx": {
+   "guess": true,
+   "words": "a small, chattering song"
+  },
+  "arctic_hare": {
+   "guess": false,
+   "words": "hops in soft snow"
+  },
+  "bearded_dragon": {
+   "guess": false,
+   "words": "a quick scurry over sand"
+  },
+  "brachiosaurus": {
+   "guess": true,
+   "words": "a long call, like a faraway horn"
+  },
+  "butterfly": {
+   "guess": false,
+   "words": "soft, fluttering wings"
+  },
+  "chameleon": {
+   "guess": false,
+   "words": "a branch swaying, leaf by leaf"
+  },
+  "clownfish": {
+   "guess": false,
+   "words": "tiny bubbles and lapping water"
+  },
+  "condor": {
+   "guess": false,
+   "words": "great wings in the wind"
+  },
+  "crab": {
+   "guess": false,
+   "words": "tiny feet tapping by the waves"
+  },
+  "deinonychus": {
+   "guess": true,
+   "words": "quiet chirps and a purr"
+  },
+  "dragonfly": {
+   "guess": false,
+   "words": "thin wings over a pond"
+  },
+  "edmontosaurus": {
+   "guess": true,
+   "words": "a hollow, trumpeting call"
+  },
+  "gila_monster": {
+   "guess": false,
+   "words": "a slow shuffle through sand"
+  },
+  "hermit_crab": {
+   "guess": false,
+   "words": "a shell knocking on pebbles"
+  },
+  "ichthyosaurus": {
+   "guess": true,
+   "words": "clicks, bubbles and a gentle whistle"
+  },
+  "iguana": {
+   "guess": false,
+   "words": "claws climbing on bark"
+  },
+  "jackrabbit": {
+   "guess": false,
+   "words": "soft, quick hops"
+  },
+  "jellyfish": {
+   "guess": false,
+   "words": "slow, soft pulses of water"
+  },
+  "ladybug": {
+   "guess": false,
+   "words": "a tiny whirr of wings"
+  },
+  "lobster": {
+   "guess": false,
+   "words": "slow claw clicks under the water"
+  },
+  "manta_ray": {
+   "guess": false,
+   "words": "a wide, gliding swell"
+  },
+  "mountain_goat": {
+   "guess": false,
+   "words": "hooves stepping on rock"
+  },
+  "octopus": {
+   "guess": false,
+   "words": "a squirt of water and wobbly bubbles"
+  },
+  "oryx": {
+   "guess": false,
+   "words": "hooves walking on hard ground"
+  },
+  "pachycephalosaurus": {
+   "guess": true,
+   "words": "three short honks"
+  },
+  "pelican": {
+   "guess": false,
+   "words": "big wings, then feet on the water"
+  },
+  "plateosaurus": {
+   "guess": true,
+   "words": "a sleepy hum"
+  },
+  "platypus": {
+   "guess": false,
+   "words": "a small splash and bubbles"
+  },
+  "plesiosaurus": {
+   "guess": true,
+   "words": "a hum under the water"
+  },
+  "pteranodon": {
+   "guess": true,
+   "words": "a creaky call and a wing beat"
+  },
+  "pufferfish": {
+   "guess": false,
+   "words": "a rush of bubbles, puffing up"
+  },
+  "rabbit": {
+   "guess": false,
+   "words": "nibbling, then two soft hops"
+  },
+  "salamander": {
+   "guess": false,
+   "words": "wet little footsteps by a stream"
+  },
+  "scorpion": {
+   "guess": false,
+   "words": "tiny feet on dry sand"
+  },
+  "sea_turtle": {
+   "guess": false,
+   "words": "slow paddling through water"
+  },
+  "seahorse": {
+   "guess": false,
+   "words": "small bubbles, going up"
+  },
+  "shark": {
+   "guess": false,
+   "words": "a long, slow swell of water"
+  },
+  "snail": {
+   "guess": false,
+   "words": "leaves rustling, very slowly"
+  },
+  "squid": {
+   "guess": false,
+   "words": "three quick squirts of water"
+  },
+  "starfish": {
+   "guess": false,
+   "words": "little waves on the shore"
+  },
+  "stegosaurus": {
+   "guess": true,
+   "words": "a slow, humming moo"
+  },
+  "t_rex": {
+   "guess": true,
+   "words": "a deep, closed-mouth rumble"
+  },
+  "therizinosaurus": {
+   "guess": true,
+   "words": "a soft double coo"
+  },
+  "tortoise": {
+   "guess": false,
+   "words": "slow, heavy steps in dry grass"
+  },
+  "triceratops": {
+   "guess": true,
+   "words": "a low grunt and a huff"
+  },
+  "turtle": {
+   "guess": false,
+   "words": "a plop into the pond"
+  }
+ },
  "photos": {
   "alligator": {
    "author": "Melanie Gaddy",
@@ -6,11 +200,29 @@
    "source": "https://www.inaturalist.org/photos/116343680",
    "title": "Alligator mississippiensis (iNaturalist photo 116343680)"
   },
+  "allosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202009_Allosaurus_fragilis.svg",
+   "title": "202009 Allosaurus fragilis (Togo picture gallery)"
+  },
   "alpaca": {
    "author": "Ryan Kurtz",
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/photos/24171815",
    "title": "Lama pacos (iNaturalist photo 24171815)"
+  },
+  "ankylosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202007_Ankylosaurus_magniventris.svg",
+   "title": "202007 Ankylosaurus magniventris (Togo picture gallery)"
+  },
+  "archaeopteryx": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202010_Archaeopteryx_lithographica.svg",
+   "title": "202010 Archaeopteryx lithographica (Togo picture gallery)"
   },
   "arctic_fox": {
    "author": "Jonatan Pie (unsplash.com/@r3dmax)",
@@ -113,6 +325,12 @@
    "license": "Public domain",
    "source": "https://commons.wikimedia.org/wiki/File:CINMS_blue_whales_(48765952588).jpg",
    "title": "CINMS blue whales (48765952588)"
+  },
+  "brachiosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202009_Brachiosaurus_altithorax.svg",
+   "title": "202009 Brachiosaurus altithorax (Togo picture gallery)"
   },
   "brown_bear": {
    "author": "Валерия Ковалева",
@@ -288,6 +506,12 @@
    "source": "https://www.inaturalist.org/observations/64532082",
    "title": "Red Deer (iNaturalist observation 64532082)"
   },
+  "deinonychus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202005_Deinonychus_antirrhopus.svg",
+   "title": "202005 Deinonychus antirrhopus (Togo picture gallery)"
+  },
   "dingo": {
    "author": "jonathon love",
    "license": "CC BY 4.0",
@@ -323,6 +547,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/photos/168446300",
    "title": "Anas platyrhynchos domesticus (iNaturalist photo 168446300)"
+  },
+  "edmontosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202002_Edmontosaurus.svg",
+   "title": "202002 Edmontosaurus (Togo picture gallery)"
   },
   "elephant": {
    "author": "Skjold Søndergaard",
@@ -527,6 +757,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/148599410",
    "title": "Alpine Ibex (iNaturalist observation 148599410)"
+  },
+  "ichthyosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202006_Ichthyosaurus_communis.svg",
+   "title": "202006 Ichthyosaurus communis (Togo picture gallery)"
   },
   "iguana": {
    "author": "Eridan Xharahi",
@@ -756,6 +992,12 @@
    "source": "https://www.inaturalist.org/observations/357263774",
    "title": "Tawny Owl (iNaturalist observation 357263774)"
   },
+  "pachycephalosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202004_Pachycephalosaurus_wyomingensis.svg",
+   "title": "202004 Pachycephalosaurus wyomingensis (Togo picture gallery)"
+  },
   "parakeet": {
    "author": "Dean Hester",
    "license": "CC BY 4.0",
@@ -798,11 +1040,23 @@
    "source": "https://www.inaturalist.org/observations/306915514",
    "title": "American Pika (iNaturalist observation 306915514)"
   },
+  "plateosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202010_Plateosaurus_engelhardti.svg",
+   "title": "202010 Plateosaurus engelhardti (Togo picture gallery)"
+  },
   "platypus": {
    "author": "Max Tibby",
    "license": "CC0 1.0",
    "source": "https://www.inaturalist.org/photos/628798628",
    "title": "Ornithorhynchus anatinus (iNaturalist photo 628798628)"
+  },
+  "plesiosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202006_Plesiosaurus_dolichodeirus.svg",
+   "title": "202006 Plesiosaurus dolichodeirus (Togo picture gallery)"
   },
   "polar_bear": {
    "author": "J Straka",
@@ -827,6 +1081,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/116469190",
    "title": "Svalbard rock ptarmigan (iNaturalist observation 116469190)"
+  },
+  "pteranodon": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202009_Pteranodon_longiceps.svg",
+   "title": "202009 Pteranodon longiceps (Togo picture gallery)"
   },
   "pufferfish": {
    "author": "Igor Balashov",
@@ -1038,17 +1298,35 @@
    "source": "https://www.inaturalist.org/photos/118675313",
    "title": "Sturnus vulgaris vulgaris (iNaturalist photo 118675313)"
   },
+  "stegosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202009_Stegosaurus_stenops.svg",
+   "title": "202009 Stegosaurus stenops (Togo picture gallery)"
+  },
   "swan": {
    "author": "Andy Wilson",
    "license": "CC0 1.0",
    "source": "https://www.inaturalist.org/photos/456025125",
    "title": "Cygnus olor (iNaturalist photo 456025125)"
   },
+  "t_rex": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202007_Tyrannosaurus_rex.svg",
+   "title": "202007 Tyrannosaurus rex (Togo picture gallery)"
+  },
   "tapir": {
    "author": "Lauren Gillett",
    "license": "CC0 1.0",
    "source": "https://www.inaturalist.org/observations/69177737",
    "title": "South American Tapir (iNaturalist observation 69177737)"
+  },
+  "therizinosaurus": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202007_Therizinosaurus_cheloniformis.svg",
+   "title": "202007 Therizinosaurus cheloniformis (Togo picture gallery)"
   },
   "tiger": {
    "author": "wilmotsenaratne",
@@ -1079,6 +1357,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/167258822",
    "title": "Red-eyed Tree Frog (iNaturalist observation 167258822)"
+  },
+  "triceratops": {
+   "author": "DataBase Center for Life Science (DBCLS)",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:202007_Triceratops_horridus.svg",
+   "title": "202007 Triceratops horridus (Togo picture gallery)"
   },
   "trumpeter_swan": {
    "author": "Alexis Williams",
@@ -1208,6 +1492,12 @@
    "source": "https://www.nps.gov/subjects/sound/sounds-bison.htm",
    "title": "Bison, Yellowstone National Park"
   },
+  "black_bear": {
+   "author": "Liya Pokrovskaya",
+   "license": "CC BY 4.0",
+   "source": "https://tandf.figshare.com/articles/dataset/Vocal_repertoire_of_Asiatic_Black_Bear_i_Ursus_i_i_thibetanus_i_cubs/825725",
+   "title": "Vocal repertoire of Asiatic Black Bear (Ursus thibetanus) cubs, sm9405"
+  },
   "blackbird": {
    "author": "Damiano Oldoni",
    "license": "CC0 1.0",
@@ -1292,6 +1582,12 @@
    "source": "https://www.inaturalist.org/observations/197502685",
    "title": "Tamias striatus, iNaturalist observation 197502685 (sound 883077)"
   },
+  "clownfish": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "cockatoo": {
    "author": "insiderelic",
    "license": "CC0 1.0",
@@ -1309,6 +1605,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/212919176",
    "title": "Canis latrans, iNaturalist observation 212919176 (sound 1012608)"
+  },
+  "crab": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
   },
   "crane": {
    "author": "Sean Frey",
@@ -1364,6 +1666,12 @@
    "source": "https://archive.org/details/SSE_Library_ANIMALS",
    "title": "ANMLFarm_Donkey in barn_CS_USC (SSE Library: ANIMALS)"
   },
+  "dragonfly": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "duck": {
    "author": "E. A.",
    "license": "CC BY 4.0",
@@ -1418,6 +1726,12 @@
    "source": "https://www.inaturalist.org/observations/268522943",
    "title": "Hylobates lar, iNaturalist observation 268522943 (sound 1360837)"
   },
+  "giraffe": {
+   "author": "Elena Volodina, Ilya Volodin, Elena Chelysheva, Roland Frey",
+   "license": "CC BY 4.0",
+   "source": "https://springernature.figshare.com/articles/media/MOESM1_of_Hiss_and_snort_call_types_of_wild-living_giraffes_Giraffa_camelopardalis_acoustic_structure_and_context/5771502",
+   "title": "Audio S1, Hiss and snort call types of wild-living giraffes"
+  },
   "goat": {
    "author": "USC Cinema / Sunset Editorial sound effects collection (preserved by Craig Smith)",
    "license": "CC0 1.0",
@@ -1471,6 +1785,12 @@
    "license": "CC0 1.0",
    "source": "https://archive.org/details/Red_Library_Animals_Birds",
    "title": "R05-05-Chickens Clucking (Red Library: Animals Birds)"
+  },
+  "hermit_crab": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
   },
   "heron": {
    "author": "National Park Service",
@@ -1538,6 +1858,18 @@
    "source": "https://www.inaturalist.org/observations/229027580",
    "title": "Capra ibex, iNaturalist observation 229027580 (sound 1130820)"
   },
+  "javelina": {
+   "author": "Rodolfo Salinas Villarreal",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/sounds/1328655",
+   "title": "Pecari tajacu, iNaturalist sound 1328655"
+  },
+  "jellyfish": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "king_penguin": {
    "author": "steve b",
    "license": "CC0 1.0",
@@ -1580,6 +1912,12 @@
    "source": "https://www.inaturalist.org/observations/303066452",
    "title": "Panthera leo melanochaita, iNaturalist observation 303066452 (sound 1590301)"
   },
+  "lobster": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "loon": {
    "author": "U.S. Fish and Wildlife Service",
    "license": "Public domain",
@@ -1609,6 +1947,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/185026410",
    "title": "Anas platyrhynchos, iNaturalist observation 185026410 (sound 819625)"
+  },
+  "manta_ray": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
   },
   "marmot": {
    "author": "Yi CHEN",
@@ -1640,6 +1984,12 @@
    "source": "https://www.inaturalist.org/observations/378367077",
    "title": "Luscinia megarhynchos, iNaturalist observation 378367077 (sound 2057865)"
   },
+  "octopus": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "orca": {
    "author": "steve b",
    "license": "CC0 1.0",
@@ -1663,6 +2013,12 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/326637676",
    "title": "Pavo cristatus, iNaturalist observation 326637676 (sound 1694674)"
+  },
+  "pelican": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
   },
   "penguin": {
    "author": "steve b",
@@ -1688,6 +2044,12 @@
    "source": "https://www.inaturalist.org/observations/194318054",
    "title": "Ochotona princeps, iNaturalist observation 194318054 (sound 861942)"
   },
+  "platypus": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "porcupine": {
    "author": "Alysa Joaquin",
    "license": "CC BY 4.0",
@@ -1705,6 +2067,12 @@
    "license": "Public domain",
    "source": "https://www.nps.gov/subjects/sound/sounds-ptarmigan.htm",
    "title": "Ptarmigan, Denali National Park and Preserve"
+  },
+  "pufferfish": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
   },
   "puffin": {
    "author": "Steve Lawson",
@@ -1736,6 +2104,12 @@
    "source": "https://www.inaturalist.org/observations/374451863",
    "title": "Vulpes vulpes, iNaturalist observation 374451863 (sound 2037695)"
   },
+  "red_panda": {
+   "author": "Dandan Cao, Hong Zhou, Wei Wei, Miaowen Lei, Shibin Yuan, Dunwu Qi, Zejun Zhang",
+   "license": "CC BY 4.0",
+   "source": "https://brill.figshare.com/articles/dataset/Vocal_repertoire_of_adult_captive_red_pandas_Ailurus_fulgens_/3145855",
+   "title": "Video 6, Vocal repertoire of adult captive red pandas"
+  },
   "river_otter": {
    "author": "Konshau Duman",
    "license": "CC BY 4.0",
@@ -1760,17 +2134,41 @@
    "source": "https://archive.org/details/GOLD_TAPE_12_Animals",
    "title": "G12-24-Rooster Crow (GOLD TAPE: 12 Animals)"
   },
+  "salamander": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "sea_lion": {
    "author": "Charla",
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/145868221",
    "title": "Zalophus californianus, iNaturalist observation 145868221 (sound 581289)"
   },
+  "sea_turtle": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "seagull": {
    "author": "Sam Hambly",
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/406608215",
    "title": "Larus argentatus, iNaturalist observation 406608215 (sound 2188480)"
+  },
+  "seahorse": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
+  "shark": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
   },
   "sheep": {
    "author": "USC Cinema / Sunset Editorial sound effects collection (preserved by Craig Smith)",
@@ -1790,17 +2188,35 @@
    "source": "https://commons.wikimedia.org/wiki/File:Sperm_Whale_Normal_Clicks.ogg",
    "title": "Sperm Whale Normal Clicks.ogg"
   },
+  "squid": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "squirrel": {
    "author": "Alejandro Rodríguez Zapata",
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/313495387",
    "title": "Sciurus vulgaris, iNaturalist observation 313495387 (sound 1634465)"
   },
+  "starfish": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
   "starling": {
    "author": "Andrew Skotnicki",
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/269169812",
    "title": "Sturnus vulgaris, iNaturalist observation 269169812 (sound 1364959)"
+  },
+  "swan": {
+   "author": "Andrejus Gaidamavičius",
+   "license": "CC BY 4.0",
+   "source": "https://www.inaturalist.org/sounds/1329989",
+   "title": "Cygnus olor, iNaturalist sound 1329989"
   },
   "tiger": {
    "author": "Shanna J. Rose, Drew Allen, Dan Noble, Jennifer A. Clarke",
@@ -1831,6 +2247,18 @@
    "license": "CC BY 4.0",
    "source": "https://www.inaturalist.org/observations/268833566",
    "title": "Meleagris gallopavo, iNaturalist observation 268833566 (sound 1363260)"
+  },
+  "turtle": {
+   "author": "Dsw4",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Waves.ogg",
+   "title": "Waves"
+  },
+  "vulture": {
+   "author": "Connor Proudfoot, Charissa N. Brons, Maarten W. A. Vis, Anne Marijke Schel, Eva S. J. van Dijk, Jorg Massen",
+   "license": "CC BY 4.0",
+   "source": "https://zenodo.org/records/20928812",
+   "title": "Audio S15, data from: The complex, graded vocal repertoire of the social Rüppell's vulture"
   },
   "walrus": {
    "author": "U.S. Geological Survey, Alaska Science Center",
