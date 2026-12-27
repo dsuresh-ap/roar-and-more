@@ -1,7 +1,6 @@
 import SwiftUI
 
-/// For grown-ups: how the app works and who made the photos and recordings.
-/// Addresses are plain text on purpose, so a child can't leave the app.
+/// For grown-ups: how the app works, with the credits one step further in.
 struct AboutView: View {
     @Environment(\.dismiss) private var dismiss
 
@@ -14,10 +13,8 @@ struct AboutView: View {
                     Text("There are no ads and nothing is tracked. The app never connects to the internet.")
                     Text("The music, artwork and app are open source under the MIT License. The lettering is Andika by SIL International, under the SIL Open Font License.")
                 }
-                ForEach(Catalog.shared.habitats) { habitat in
-                    Section(habitat.name) {
-                        ForEach(habitat.animals) { CreditRow(animal: $0) }
-                    }
+                Section {
+                    NavigationLink("Credits") { CreditsView() }.accessibilityIdentifier("about-credits")
                 }
             }
             .navigationTitle("For grown-ups")
@@ -28,6 +25,19 @@ struct AboutView: View {
             }
         }
         .frame(minWidth: 320, idealWidth: 520, minHeight: 400, idealHeight: 640)
+    }
+}
+
+/// Who made each photo, drawing and recording.
+/// Addresses are plain text on purpose, so a child can't leave the app.
+private struct CreditsView: View {
+    var body: some View {
+        List(Catalog.shared.habitats) { habitat in
+            Section(habitat.name) {
+                ForEach(habitat.animals) { CreditRow(animal: $0) }
+            }
+        }
+        .navigationTitle("Credits")
     }
 }
 

@@ -205,9 +205,22 @@ final class RoarAndMoreUITests: XCTestCase {
     @MainActor func testGrownUpsCanReadTheCredits() {
         launch()
         press(find("about"))
-        XCTAssertTrue(app.staticTexts["For grown-ups"].firstMatch.waitForExistence(timeout: 5), "The credits didn't open")
+        XCTAssertTrue(app.staticTexts["For grown-ups"].firstMatch.waitForExistence(timeout: 5), "The page for grown-ups didn't open")
         XCTAssertEqual(app.links.count, 0, "Nothing should lead a child out of the app")
+        let credit = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'inaturalist.org'")).firstMatch
+        XCTAssertFalse(credit.exists, "Credits belong on their own page")
         snapshot("about")
+
+        press(button("about-credits"))
+        XCTAssertTrue(credit.waitForExistence(timeout: 5), "The credits didn't open")
+        XCTAssertEqual(app.links.count, 0, "Nothing should lead a child out of the app")
+        snapshot("credits")
+        #if os(iOS)
+        press(app.navigationBars["Credits"].buttons.firstMatch)
+        #else
+        press(app.toolbars.buttons.firstMatch)
+        #endif
+        XCTAssertTrue(button("about-done").waitForExistence(timeout: 5), "Back should return to the page for grown-ups")
         press(button("about-done"))
         XCTAssertTrue(button("about").waitForExistence(timeout: 5))
     }

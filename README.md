@@ -48,6 +48,6 @@ The tests check that every animal has a square photo, a credit and an open licen
 
 The code, artwork, icon, music and made-up sounds are under the [MIT License](LICENSE).
 
-The animal photos and recordings belong to the people who made them. Each is public domain, CC0 or Creative Commons Attribution. [CREDITS.md](CREDITS.md) lists every author, source and licence, and the app shows the same list under "For grown-ups". Photos were cropped and resized. Recordings were trimmed, filtered and evened out in volume. Sounds made for the app are listed separately, because they aren't the animals' real voices.
+The animal photos and recordings belong to the people who made them. Each is public domain, CC0 or Creative Commons Attribution. [CREDITS.md](CREDITS.md) lists every author, source and licence, and the app shows the same list under "For grown-ups", then "Credits". Photos were cropped and resized. Recordings were trimmed, filtered and evened out in volume. Sounds made for the app are listed separately, because they aren't the animals' real voices.
 
 The lettering is [Andika](https://software.sil.org/andika/) by SIL International, made for people learning to read, under the [SIL Open Font License](RoarAndMore/Resources/Fonts/Andika-OFL.txt).
