@@ -1,58 +1,28 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Roar and More is a calm SpriteKit game for toddlers on iPhone, iPad and Mac. Press an animal, hear its sound or its name. See README.md for the folder layout.
 
-## Project Overview
+## Rules that shape every change
 
-"Roar and More" is a children's educational app available on iOS and Android. The app teaches young children about animals through interactive sound play organized by categories. When a child taps on an animal image, they hear the animal's sound with ultra-low latency.
+- Calm first: muted colours, slow easing, nothing that flashes, shakes, scores or rewards. Nothing moves on its own except the ring around the animal being heard.
+- No ads, analytics, network calls, or links out of the app. Source addresses in the credits are plain text on purpose.
+- Children can't read yet: every action needs a picture, and press targets are at least 52 points.
+- Every photo and recording must be public domain, CC0 or CC BY, with an entry in `credits.json`. Tests enforce it.
+- Text contrast is at least 4.5:1 in every habitat. Tests enforce it.
 
-### Platforms
-- **iOS:** SwiftUI app targeting iOS 26.2+, supports iPhone, iPad, visionOS
-- **Android:** Kotlin app targeting Android 9.0+ (API 28-36)
+## Commands
 
-### Features
-- **3 Animal Categories:** Farm Animals, Wild Animals, Birds (4 animals each)
-- **12 Total Animals:** Dog, Cow, Sheep, Pig, Lion, Elephant, Monkey, Frog, Duck, Chicken, Owl, Parrot
-- **Ultra-Low-Latency Audio:** Preloaded sounds play instantly on tap (<50ms)
-- **Page-Based Navigation:** Swipe or use large arrow buttons to move between animals
-- **Category Selection:** Choose a category to explore its animals
-- **Child-Friendly UI:** Large touch targets, colorful design, simple navigation
-- **Platform-Specific Design:** iOS HIG (SwiftUI), Material Design 3 (Kotlin)
+```bash
+xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -destination "platform=iOS Simulator,name=iPhone 17"
+python3 Tools/make_landscape.py RoarAndMore/Resources/landscape.json   # redraw the landscape
+python Tools/make_music.py out.wav                                     # needs numpy
+```
 
-### Navigation Flow
-1. **Category Selection Screen** → Display 3 category cards
-2. **Tap Category** → Navigate to animal pages for that category
-3. **Animal Pages** → Swipe or use arrows to move between 4 animals
-4. **Tap Animal** → Play sound instantly (preloaded audio)
-5. **Back Button** → Return to category selection
+## How it works
 
-### Project Structure
-- `/ios/` - SwiftUI iOS application
-  - Models: Animal, AnimalCategory
-  - Views: CategorySelectionView, CategoryDetailView, AnimalPageView
-  - Managers: AudioManager (AVAudioPlayer with preloading)
-- `/android/` - Kotlin Android application
-  - Activities: MainActivity (categories), CategoryDetailActivity (paging)
-  - Models: Animal, AnimalCategory
-  - Adapters: CategoryAdapter, AnimalPagerAdapter
-  - Utils: SoundManager (SoundPool with preloading)
-
-### Development Guidelines
-- **iOS:** Use SwiftUI with NavigationStack, TabView for paging, AVAudioPlayer for audio
-- **Android:** Use ViewPager2 for paging, SoundPool (NOT MediaPlayer) for low-latency audio
-- **Audio CRITICAL:** All sounds must be preloaded on app launch for instant playback
-- **Assets:** Cartoon-style images (1024x1024px), MP3 audio files (<100KB, <2s duration)
-- **Testing:** Unit and UI tests for both platforms
-- **Audio Behavior:** Stop current sound and restart on tap
-
-### Performance Requirements
-- **Audio Latency:** Maximum 50ms from tap to sound playback (preload all sounds)
-- **UI Responsiveness:** Immediate visual feedback on tap (scale animation)
-- **Page Transitions:** Smooth swipe animations between animal pages
-
-### Getting Started
-See README.md for build instructions for each platform.
-
-## License
-
-This project uses the MIT License (see LICENSE file).
+- `Stage` owns the view, audio and saved choices, and switches scenes. `StageScene` handles scrolling, pressing, mouse and keyboard for both screens. Scenes rebuild themselves in `layout()` whenever the size, safe area or a choice changes.
+- The scene origin is the top left, so content runs into negative y.
+- Anything pressable is a `PressTarget`. `StageView` exposes the visible ones to VoiceOver, and the UI tests drive the app through the same elements, so ids and statuses ("Playing sound", "Saying name") are part of the test contract.
+- Landscape art repeats every 420 points, so wave cycles in `make_landscape.py` must be whole numbers.
+- The app and unit tests default to main actor isolation. Plain data types are `nonisolated`.
+- The project uses synchronized folders: new files on disk join the target without editing the project file. Resource file names must be unique across folders.

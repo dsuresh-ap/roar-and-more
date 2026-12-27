@@ -1,96 +1,53 @@
-# Roar and More 🦁🐮🦆
+# Roar and More
 
-A delightful educational app for young children to learn about animals through instant sound playback and colorful illustrations.
+A calm animal game for young children. Press an animal to hear its sound or its name.
 
-## ✨ Features
-- **3 Animal Categories:** Farm Animals, Wild Animals, Birds
-- **12 Interactive Animals:** 4 animals per category
-- **Ultra-Low-Latency Audio:** Sounds play instantly on tap (<50ms)
-- **Easy Navigation:** Swipe or use big arrow buttons to explore
-- **Category Selection:** Choose a category to start exploring
-- **Child-Optimized:** Large touch targets, bright colors, simple UI
-- **Platform-Native:** iOS (SwiftUI) and Android (Kotlin) with platform-specific design
+The world is one paper-cut landscape. It starts at the icy peaks and scrolls down through mountains, forest, jungle, grassland, desert, farm, city, river and ocean. Press a place to meet the animals that live there.
 
-## 🐾 Animals by Category
+- **Many animals or one big one.** Browse a scrolling grid, or swipe through one large animal at a time.
+- **Sounds or names.** A switch chooses what pressing an animal does. Animals without a recording say their name.
+- **Quiet by design.** Muted colours, slow movement, no flashing, scores or timers, and soft music that steps back when an animal is heard. The music can be turned off.
+- **Private.** No ads, analytics or purchases, and the app never connects to the internet.
+- **For everyone.** Works on iPhone, iPad and Mac, with VoiceOver, Reduce Motion, and keyboard control on iPad and Mac.
 
-### 🚜 Farm Animals
-Dog, Cow, Sheep, Pig
+## Build it
 
-### 🌴 Wild Animals
-Lion, Elephant, Monkey, Frog
+You need Xcode 27 or later. The app runs on iOS 18, iPadOS 18 and macOS 15 or later, and uses no packages.
 
-### 🪶 Birds
-Duck, Chicken, Owl, Parrot
+1. Open `Roar and More.xcodeproj`.
+2. To run on your own device, choose your team and a bundle identifier of your own under Signing & Capabilities.
+3. Choose a device and press Run.
 
-## 📱 Platforms
+Run every unit and end-to-end test from the command line:
 
-### iOS (SwiftUI)
-**Requirements:**
-- Xcode 26.2+
-- iOS 26.2+ / iPadOS 26.2+
-- Swift 5.0
+```bash
+xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -destination "platform=iOS Simulator,name=iPhone 17"
+```
 
-**Build Instructions:**
-1. Open `ios/Roar and More/Roar and More.xcodeproj` in Xcode
-2. Select target device/simulator
-3. Build and run (⌘R)
+## How it's put together
 
-**Project Structure:**
-- `Models/` - Animal and AnimalCategory models
-- `Views/` - CategorySelectionView, CategoryDetailView, AnimalPageView
-- `Managers/` - AudioManager (preloaded AVAudioPlayer)
-- `Sounds/` - Audio files (.mp3)
-- `Assets.xcassets/` - Images, category icons, colors
+| Folder | What's in it |
+| --- | --- |
+| `RoarAndMore/App` | Launch, the SpriteKit view, accessibility, the screen for grown-ups |
+| `RoarAndMore/Scenes` | The world, the habitats, cards, buttons, and touch, mouse and keyboard input |
+| `RoarAndMore/Art` | Draws the landscape from `landscape.json`, and loads photos |
+| `RoarAndMore/Audio` | Animal recordings, spoken names, background music |
+| `RoarAndMore/Model` | Animals, credits, saved choices, scrolling |
+| `RoarAndMore/Resources` | Photos, sounds, music, font and data |
+| `Tools` | Scripts that make the artwork, the icon and the music, and import animals |
 
-**Key Technologies:**
-- SwiftUI NavigationStack
-- TabView with PageTabViewStyle (swipeable pages)
-- AVAudioPlayer (preloaded for low latency)
+### Add an animal
 
-### Android (Kotlin)
-**Requirements:**
-- Android Studio
-- Min SDK 28 (Android 9.0)
-- Target SDK 36
+1. Add it to `Tools/animals.json`.
+2. Put a square photo of at least 800 pixels in `Resources/Photos`, named after its id, and a short recording in `Resources/Sounds` if there is one.
+3. Add it to `catalog.json`, and its source and licence to `credits.json`, in `Resources`.
 
-**Build Instructions:**
-1. Open `android/` folder in Android Studio
-2. Sync Gradle (will download ViewPager2 dependency)
-3. Select device/emulator
-4. Run app
+The tests check that every animal has a square photo, a credit and an open licence.
 
-**Project Structure:**
-- `models/` - Animal and AnimalCategory models
-- `adapters/` - CategoryAdapter, AnimalPagerAdapter
-- `utils/` - SoundManager (preloaded SoundPool)
-- `res/layout/` - XML layouts (category selection, ViewPager2)
-- `res/drawable/` - Animal images, category icons
-- `res/raw/` - Audio files
+## Licences
 
-**Key Technologies:**
-- ViewPager2 (swipeable pages)
-- Material Design 3 components
-- SoundPool (preloaded for low latency)
+The code, artwork, icon and music are under the [MIT License](LICENSE).
 
-## 🎵 Audio Performance
-All animal sounds are **preloaded on app launch** for instant playback. Tapping an animal triggers the sound in under 50ms with no noticeable delay.
+The animal photos and recordings belong to the people who made them. Each is public domain, CC0 or Creative Commons Attribution. [CREDITS.md](CREDITS.md) lists every author, source and licence, and the app shows the same list under "For grown-ups". Photos were cropped and resized. Recordings were trimmed, filtered and evened out in volume.
 
-## 🎨 Design Philosophy
-- **Large Touch Targets:** Minimum 120pt (iOS) / 80dp (Android) for small hands
-- **Bright Colors:** Category-coded themes for visual learning
-- **One Animal Per Page:** Focused, distraction-free experience
-- **Visual Feedback:** Scale animations on tap
-
-## 📖 Navigation Flow
-1. Launch app → **Category Selection Screen**
-2. Tap a category (e.g., "Farm Animals")
-3. View animals in full-screen pages (one per page)
-4. Swipe or tap arrows to move between animals
-5. Tap animal to hear its sound instantly
-6. Back button returns to category selection
-
-## 📄 License
-MIT License (see LICENSE file)
-
-## 🛠️ Development
-Created with Claude Code for educational purposes. Optimized for children ages 2-6.
+The lettering is [Andika](https://software.sil.org/andika/) by SIL International, made for people learning to read, under the [SIL Open Font License](RoarAndMore/Resources/Fonts/Andika-OFL.txt).

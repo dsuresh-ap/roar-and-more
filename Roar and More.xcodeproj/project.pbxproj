@@ -1,0 +1,237 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		A00000000000000000000100 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Roar and More.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000101 = {isa = PBXFileSystemSynchronizedRootGroup; path = RoarAndMore; sourceTree = "<group>"; };
+		A00000000000000000000102 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000103 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000104 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000105 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000108;
+			buildPhases = (A00000000000000000000102, A00000000000000000000103, A00000000000000000000104, );
+			buildRules = ();
+			dependencies = ();
+			fileSystemSynchronizedGroups = (A00000000000000000000101, );
+			name = "Roar and More";
+			productName = "Roar and More";
+			productReference = A00000000000000000000100;
+			productType = "com.apple.product-type.application";
+		};
+		A00000000000000000000109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UIRequiresFullScreen[sdk=iphone*]" = NO;
+				"INFOPLIST_KEY_UIStatusBarHidden[sdk=iphone*]" = YES;
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "$(inherited) @executable_path/../Frameworks";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Roar and More";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "MIT License";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhananjaysuresh.Roar-and-More";
+				PRODUCT_MODULE_NAME = RoarAndMore;
+				PRODUCT_NAME = "Roar and More";
+			};
+			name = Debug;
+		};
+		A00000000000000000000110 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphone*]" = YES;
+				"INFOPLIST_KEY_UIRequiresFullScreen[sdk=iphone*]" = NO;
+				"INFOPLIST_KEY_UIStatusBarHidden[sdk=iphone*]" = YES;
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "$(inherited) @executable_path/../Frameworks";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Roar and More";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "MIT License";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhananjaysuresh.Roar-and-More";
+				PRODUCT_MODULE_NAME = RoarAndMore;
+				PRODUCT_NAME = "Roar and More";
+			};
+			name = Release;
+		};
+		A00000000000000000000108 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000109, A00000000000000000000110, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000200 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoarAndMoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000201 = {isa = PBXFileSystemSynchronizedRootGroup; path = RoarAndMoreTests; sourceTree = "<group>"; };
+		A00000000000000000000202 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000203 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000204 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000205 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000208;
+			buildPhases = (A00000000000000000000202, A00000000000000000000203, A00000000000000000000204, );
+			buildRules = ();
+			dependencies = (A00000000000000000000206, );
+			fileSystemSynchronizedGroups = (A00000000000000000000201, );
+			name = RoarAndMoreTests;
+			productName = RoarAndMoreTests;
+			productReference = A00000000000000000000200;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A00000000000000000000206 = {isa = PBXTargetDependency; target = A00000000000000000000105; targetProxy = A00000000000000000000207; };
+		A00000000000000000000207 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = A00000000000000000000105; remoteInfo = "Roar and More"; };
+		A00000000000000000000209 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhananjaysuresh.Roar-and-MoreTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roar and More.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Roar and More";
+			};
+			name = Debug;
+		};
+		A00000000000000000000210 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhananjaysuresh.Roar-and-MoreTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Roar and More.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Roar and More";
+			};
+			name = Release;
+		};
+		A00000000000000000000208 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000209, A00000000000000000000210, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000300 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoarAndMoreUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000301 = {isa = PBXFileSystemSynchronizedRootGroup; path = RoarAndMoreUITests; sourceTree = "<group>"; };
+		A00000000000000000000302 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000303 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000304 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A00000000000000000000305 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000308;
+			buildPhases = (A00000000000000000000302, A00000000000000000000303, A00000000000000000000304, );
+			buildRules = ();
+			dependencies = (A00000000000000000000306, );
+			fileSystemSynchronizedGroups = (A00000000000000000000301, );
+			name = RoarAndMoreUITests;
+			productName = RoarAndMoreUITests;
+			productReference = A00000000000000000000300;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		A00000000000000000000306 = {isa = PBXTargetDependency; target = A00000000000000000000105; targetProxy = A00000000000000000000307; };
+		A00000000000000000000307 = {isa = PBXContainerItemProxy; containerPortal = A00000000000000000000001; proxyType = 1; remoteGlobalIDString = A00000000000000000000105; remoteInfo = "Roar and More"; };
+		A00000000000000000000309 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhananjaysuresh.Roar-and-MoreUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				TEST_TARGET_NAME = "Roar and More";
+			};
+			name = Debug;
+		};
+		A00000000000000000000310 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dhananjaysuresh.Roar-and-MoreUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				TEST_TARGET_NAME = "Roar and More";
+			};
+			name = Release;
+		};
+		A00000000000000000000308 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000309, A00000000000000000000310, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000002 = {isa = PBXGroup; children = (A00000000000000000000101, A00000000000000000000201, A00000000000000000000301, A00000000000000000000003, ); sourceTree = "<group>"; };
+		A00000000000000000000003 = {isa = PBXGroup; children = (A00000000000000000000100, A00000000000000000000200, A00000000000000000000300, ); name = Products; sourceTree = "<group>"; };
+		A00000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 7V795ZVY5R;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 7V795ZVY5R;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 1.0;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A00000000000000000000004 = {isa = XCConfigurationList; buildConfigurations = (A00000000000000000000005, A00000000000000000000006, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A00000000000000000000001 = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 2730; LastUpgradeCheck = 2730; TargetAttributes = { A00000000000000000000205 = { TestTargetID = A00000000000000000000105; }; A00000000000000000000305 = { TestTargetID = A00000000000000000000105; }; }; };
+			buildConfigurationList = A00000000000000000000004;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = A00000000000000000000002;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A00000000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (A00000000000000000000105, A00000000000000000000205, A00000000000000000000305, );
+		};
+	};
+	rootObject = A00000000000000000000001;
+}

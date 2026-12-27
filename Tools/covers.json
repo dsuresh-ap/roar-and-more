@@ -1,0 +1,12 @@
+{
+ "ice": ["polar_bear", "arctic_fox", "puffin", "harp_seal", "king_penguin"],
+ "mountain": ["red_panda", "giant_panda", "marmot", "snow_leopard", "black_bear"],
+ "forest": ["red_fox", "deer", "hedgehog", "wolf", "squirrel"],
+ "jungle": ["tiger", "tree_frog", "toucan", "lemur", "gorilla"],
+ "grassland": ["lion", "elephant", "giraffe", "zebra", "kangaroo"],
+ "desert": ["camel", "meerkat", "fennec_fox", "tortoise", "roadrunner"],
+ "farm": ["cow", "pig", "sheep", "horse", "rooster"],
+ "city": ["cat", "dog", "robin", "raccoon", "butterfly"],
+ "wetland": ["frog", "flamingo", "turtle", "river_otter", "kingfisher"],
+ "ocean": ["dolphin", "clownfish", "sea_turtle", "sea_otter", "octopus"]
+}
