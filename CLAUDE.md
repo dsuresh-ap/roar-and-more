@@ -18,6 +18,8 @@ xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -dest
 python3 Tools/make_landscape.py RoarAndMore/Resources/landscape.json   # redraw the landscape
 python Tools/make_music.py out.wav                                     # needs numpy
 python Tools/make_gentle_sounds.py waves.wav out/                      # needs numpy, see the script for waves.wav
+python3 Tools/check_listing.py                                         # App Store text limits, and the two copies of the privacy policy
+Tools/make_screenshots.sh SIMULATOR_ID store/screenshots/FOLDER        # App Store pictures; add "landscape" for iPad
 ```
 
 ## How it works
@@ -27,4 +29,6 @@ python Tools/make_gentle_sounds.py waves.wav out/                      # needs n
 - Anything pressable is a `PressTarget`. `StageView` exposes the visible ones to VoiceOver, and the UI tests drive the app through the same elements, so ids and statuses ("Playing sound", "Saying name") are part of the test contract.
 - Landscape art repeats every 420 points, so wave cycles in `make_landscape.py` must be whole numbers.
 - The app and unit tests default to main actor isolation. Plain data types are `nonisolated`.
+- `PRIVACY.md` and `PrivacyText.swift` are the same policy. Change both. `docs/RELEASE.md` has the App Store steps.
+- iPhone and iPad allow one window (`Support/Info.plist`), because `Stage` has a single view.
 - The project uses synchronized folders: new files on disk join the target without editing the project file. Resource file names must be unique across folders.

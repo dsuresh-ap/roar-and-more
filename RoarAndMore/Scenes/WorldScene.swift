@@ -93,7 +93,7 @@ final class WorldScene: StageScene {
         label.zPosition = 201
         content.addChild(label)
         targets.append(PressTarget(id: "about", label: "For grown-ups", node: label,
-                                   area: .centered(CGSize(width: label.frame.width + 48, height: 48))) { [stage] in stage.showAbout() })
+                                   area: .centered(CGSize(width: label.frame.width + 48, height: 52))) { [stage] in stage.showAbout() })
     }
 
     private func addMusicButton(_ band: Landscape.Band) {

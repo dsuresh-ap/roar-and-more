@@ -32,7 +32,12 @@ struct RoarAndMoreApp: App {
         StageViewHost(stage: stage)
             .ignoresSafeArea()
             .sheet(isPresented: $stage.isShowingAbout) { AboutView() }
-            .onChange(of: phase) { _, phase in stage.appBecameActive(phase == .active) }
+            .onChange(of: phase) { _, phase in
+                stage.appBecameActive(phase == .active)
+                #if canImport(UIKit)
+                if phase == .active { AgeSignal.askIfRequired(in: stage.view.window?.rootViewController) }
+                #endif
+            }
     }
 
     private static func registerFonts() {

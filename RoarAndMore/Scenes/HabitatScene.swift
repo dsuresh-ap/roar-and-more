@@ -177,9 +177,10 @@ final class HabitatScene: StageScene {
         (previous, following) = (left, right)
         guard !isShort else { return }
 
-        let name = SKLabelNode.line(habitat.name, size: 28, color: band.ink, maxWidth: size.width - 232)
+        let name = SKLabelNode.line(habitat.name, size: 28, color: band.ink, maxWidth: size.width - insets.left - insets.right - 232)
         name.verticalAlignmentMode = .center
-        name.position = CGPoint(x: size.width / 2, y: y)
+        // Between the arrows, which a camera on one side can push over.
+        name.position = CGPoint(x: (left.node.position.x + right.node.position.x) / 2, y: y)
         name.zPosition = 3
         overlay.addChild(name)
     }
