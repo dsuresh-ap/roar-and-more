@@ -114,6 +114,9 @@ final class StageView: SKView {
     /// The click that brings the window forward also presses what's under it.
     override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
 
+    /// SpriteKit passes clicks on to the scene, but not scrolling.
+    override func scrollWheel(with event: NSEvent) { stageScene?.scrollWheel(with: event) }
+
     override func isAccessibilityElement() -> Bool { true }
     override func accessibilityRole() -> NSAccessibility.Role? { .group }
     override func accessibilityChildren() -> [Any]? { currentElements() }
