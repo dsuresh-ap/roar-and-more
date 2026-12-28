@@ -71,7 +71,8 @@ struct MacPlaythroughTests {
         for _ in 0..<60 {
             if let frame = element(id)?.accessibilityFrame(), frame.midY > window.frame.minY + 80 { return }
             let wheel = try #require(CGEvent(scrollWheelEvent2Source: nil, units: .pixel, wheelCount: 1, wheel1: -120, wheel2: 0, wheel3: 0))
-            view.scene?.scrollWheel(with: try #require(NSEvent(cgEvent: wheel)))
+            // Through the view, as a real mouse or trackpad would.
+            view.scrollWheel(with: try #require(NSEvent(cgEvent: wheel)))
             try await Task.sleep(for: .seconds(0.03))
         }
         Issue.record("Couldn't scroll to \(id)")

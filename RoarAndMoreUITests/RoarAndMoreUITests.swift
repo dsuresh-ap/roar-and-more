@@ -13,7 +13,8 @@ final class RoarAndMoreUITests: XCTestCase {
     /// Starts the app fresh. Every test calls this first.
     @MainActor private func launch() {
         continueAfterFailure = false
-        app.launchArguments = ["-resetChoices", "-ApplePersistenceIgnoreState", "YES"]
+        // The pair goes first, or macOS takes "YES" for a file to open and shows no window.
+        app.launchArguments = ["-ApplePersistenceIgnoreState", "YES", "-resetChoices"]
         app.launch()
     }
 
@@ -207,7 +208,7 @@ final class RoarAndMoreUITests: XCTestCase {
         press(find("about"))
         XCTAssertTrue(app.staticTexts["For grown-ups"].firstMatch.waitForExistence(timeout: 5), "The page for grown-ups didn't open")
         XCTAssertEqual(app.links.count, 0, "Nothing should lead a child out of the app")
-        let credit = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'inaturalist.org'")).firstMatch
+        let credit = app.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS 'inaturalist.org' OR value CONTAINS 'inaturalist.org'")).firstMatch
         XCTAssertFalse(credit.exists, "Credits belong on their own page")
         snapshot("about")
 
@@ -218,7 +219,7 @@ final class RoarAndMoreUITests: XCTestCase {
         #if os(iOS)
         press(app.navigationBars["Credits"].buttons.firstMatch)
         #else
-        press(app.toolbars.buttons.firstMatch)
+        press(app.sheets.buttons.firstMatch)
         #endif
         XCTAssertTrue(button("about-done").waitForExistence(timeout: 5), "Back should return to the page for grown-ups")
         press(button("about-done"))
