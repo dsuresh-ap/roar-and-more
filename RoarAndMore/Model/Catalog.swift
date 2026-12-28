@@ -51,6 +51,15 @@ nonisolated struct Credits: Decodable, Sendable {
     let made: [String: MadeSound]
 
     static let shared: Credits = Bundle.main.decode("credits")
+
+    /// Where to read each licence. Creative Commons asks for the address next to the credit.
+    static let licenses = [
+        ("CC BY 4.0", "https://creativecommons.org/licenses/by/4.0/"),
+        ("CC BY 3.0", "https://creativecommons.org/licenses/by/3.0/"),
+        ("CC BY 2.5", "https://creativecommons.org/licenses/by/2.5/"),
+        ("CC BY 2.0", "https://creativecommons.org/licenses/by/2.0/"),
+        ("CC0 1.0", "https://creativecommons.org/publicdomain/zero/1.0/"),
+    ]
 }
 
 nonisolated extension Bundle {

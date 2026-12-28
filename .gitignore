@@ -5,3 +5,4 @@ DerivedData/
 build/
 *.xcresult
 .claude/settings.local.json
+__pycache__/

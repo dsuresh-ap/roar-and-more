@@ -14,7 +14,7 @@ final class RoarAndMoreUITests: XCTestCase {
     @MainActor private func launch() {
         continueAfterFailure = false
         // The pair goes first, or macOS takes "YES" for a file to open and shows no window.
-        app.launchArguments = ["-ApplePersistenceIgnoreState", "YES", "-resetChoices"]
+        app.launchArguments = ["-ApplePersistenceIgnoreState", "YES", "-resetChoices", "-skipAgeSignal"]
         app.launch()
     }
 
@@ -224,6 +224,16 @@ final class RoarAndMoreUITests: XCTestCase {
         XCTAssertTrue(button("about-done").waitForExistence(timeout: 5), "Back should return to the page for grown-ups")
         press(button("about-done"))
         XCTAssertTrue(button("about").waitForExistence(timeout: 5))
+    }
+
+    @MainActor func testGrownUpsCanReadThePrivacyPolicy() {
+        launch()
+        press(find("about"))
+        XCTAssertTrue(button("about-privacy").waitForExistence(timeout: 5), "The page for grown-ups didn't open")
+        press(button("about-privacy"))
+        XCTAssertTrue(app.staticTexts["Roar and More collects nothing."].waitForExistence(timeout: 5), "The policy didn't open")
+        XCTAssertEqual(app.links.count, 0, "Nothing should lead a child out of the app")
+        snapshot("privacy")
     }
 
     #if os(iOS)

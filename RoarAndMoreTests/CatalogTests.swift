@@ -59,6 +59,11 @@ struct CatalogTests {
         #expect(Set(Credits.shared.made.filter(\.value.guess).keys) == Set(dinosaurs))
     }
 
+    @Test func everyCreativeCommonsLicenceHasAnAddress() {
+        let used = Set((Array(Credits.shared.photos.values) + Array(Credits.shared.sounds.values)).map(\.license).filter { $0.hasPrefix("CC") })
+        #expect(used == Set(Credits.licenses.map(\.0)))
+    }
+
     private func check(_ credit: Credit) {
         #expect(!credit.author.isEmpty)
         #expect(credit.source.hasPrefix("https://"))

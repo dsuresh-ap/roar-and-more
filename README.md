@@ -7,7 +7,7 @@ The world is one paper-cut landscape. It starts at the icy peaks and scrolls dow
 - **Many animals or one big one.** Browse a scrolling grid, or swipe through one large animal at a time.
 - **Sounds or names.** A switch chooses what pressing an animal does. Quiet animals, like starfish, have a gentle sound from where they live, and the rest say their name.
 - **Quiet by design.** Muted colours, slow movement, no flashing, scores or timers, and soft music that steps back when an animal is heard. The music can be turned off.
-- **Private.** No ads, analytics or purchases, and the app never connects to the internet.
+- **Private.** No ads, analytics or purchases, and the app never connects to the internet. See the [privacy policy](PRIVACY.md).
 - **For everyone.** Works on iPhone, iPad and Mac, with VoiceOver, Reduce Motion, and keyboard control on iPad and Mac.
 
 ## Build it
@@ -15,7 +15,7 @@ The world is one paper-cut landscape. It starts at the icy peaks and scrolls dow
 You need Xcode 27 or later. The app runs on iOS 18, iPadOS 18 and macOS 15 or later, and uses no packages.
 
 1. Open `Roar and More.xcodeproj`.
-2. To run on your own device, choose your team and a bundle identifier of your own under Signing & Capabilities.
+2. To run on your own device, choose your team and a bundle identifier of your own under Signing & Capabilities. If your team can't use Declared Age Range, remove that capability.
 3. Choose a device and press Run.
 
 Run every unit and end-to-end test from the command line:
@@ -34,7 +34,9 @@ xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -dest
 | `RoarAndMore/Audio` | Animal recordings, spoken names, background music |
 | `RoarAndMore/Model` | Animals, credits, saved choices, scrolling |
 | `RoarAndMore/Resources` | Photos, sounds, music, font and data |
-| `Tools` | Scripts that make the artwork, the icon, the music and the gentle sounds, and import animals |
+| `Support` | Settings for the iPhone and iPad build |
+| `Tools` | Scripts that make the artwork, the icon, the music and the gentle sounds, import animals, and prepare the App Store release |
+| `store` | App Store text and pictures |
 
 ### Add an animal
 
@@ -43,6 +45,10 @@ xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -dest
 3. Add it to `catalog.json`, and its source and licence to `credits.json`, in `Resources`.
 
 The tests check that every animal has a square photo, a credit and an open licence.
+
+## Help and releases
+
+Parents can start with [SUPPORT.md](SUPPORT.md). The steps for an App Store release are in [docs/RELEASE.md](docs/RELEASE.md).
 
 ## Licences
 
