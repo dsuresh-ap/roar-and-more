@@ -1,0 +1,1316 @@
+[
+ {
+  "id": "ice",
+  "name": "Ice",
+  "animals": [
+   {
+    "id": "polar_bear",
+    "name": "Polar bear",
+    "scientific": "Ursus maritimus",
+    "vocal": true
+   },
+   {
+    "id": "penguin",
+    "name": "Emperor penguin",
+    "scientific": "Aptenodytes forsteri",
+    "vocal": true
+   },
+   {
+    "id": "walrus",
+    "name": "Walrus",
+    "scientific": "Odobenus rosmarus",
+    "vocal": true
+   },
+   {
+    "id": "arctic_fox",
+    "name": "Arctic fox",
+    "scientific": "Vulpes lagopus",
+    "vocal": true
+   },
+   {
+    "id": "reindeer",
+    "name": "Reindeer",
+    "scientific": "Rangifer tarandus",
+    "vocal": true
+   },
+   {
+    "id": "snowy_owl",
+    "name": "Snowy owl",
+    "scientific": "Bubo scandiacus",
+    "vocal": true
+   },
+   {
+    "id": "harp_seal",
+    "name": "Harp seal",
+    "scientific": "Pagophilus groenlandicus",
+    "vocal": true
+   },
+   {
+    "id": "beluga",
+    "name": "Beluga whale",
+    "scientific": "Delphinapterus leucas",
+    "vocal": true
+   },
+   {
+    "id": "narwhal",
+    "name": "Narwhal",
+    "scientific": "Monodon monoceros",
+    "vocal": true
+   },
+   {
+    "id": "musk_ox",
+    "name": "Musk ox",
+    "scientific": "Ovibos moschatus",
+    "vocal": true
+   },
+   {
+    "id": "husky",
+    "name": "Husky",
+    "scientific": "Canis familiaris (Siberian Husky)",
+    "vocal": true
+   },
+   {
+    "id": "puffin",
+    "name": "Puffin",
+    "scientific": "Fratercula arctica",
+    "vocal": true
+   },
+   {
+    "id": "arctic_hare",
+    "name": "Arctic hare",
+    "scientific": "Lepus arcticus",
+    "vocal": false
+   },
+   {
+    "id": "ptarmigan",
+    "name": "Ptarmigan",
+    "scientific": "Lagopus muta",
+    "vocal": true
+   },
+   {
+    "id": "king_penguin",
+    "name": "King penguin",
+    "scientific": "Aptenodytes patagonicus",
+    "vocal": true
+   },
+   {
+    "id": "arctic_tern",
+    "name": "Arctic tern",
+    "scientific": "Sterna paradisaea",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "mountain",
+  "name": "Mountains",
+  "animals": [
+   {
+    "id": "snow_leopard",
+    "name": "Snow leopard",
+    "scientific": "Panthera uncia",
+    "vocal": true
+   },
+   {
+    "id": "mountain_goat",
+    "name": "Mountain goat",
+    "scientific": "Oreamnos americanus",
+    "vocal": false
+   },
+   {
+    "id": "bald_eagle",
+    "name": "Bald eagle",
+    "scientific": "Haliaeetus leucocephalus",
+    "vocal": true
+   },
+   {
+    "id": "golden_eagle",
+    "name": "Golden eagle",
+    "scientific": "Aquila chrysaetos",
+    "vocal": true
+   },
+   {
+    "id": "ibex",
+    "name": "Ibex",
+    "scientific": "Capra ibex",
+    "vocal": true
+   },
+   {
+    "id": "marmot",
+    "name": "Marmot",
+    "scientific": "Marmota marmota",
+    "vocal": true
+   },
+   {
+    "id": "pika",
+    "name": "Pika",
+    "scientific": "Ochotona princeps",
+    "vocal": true
+   },
+   {
+    "id": "yak",
+    "name": "Yak",
+    "scientific": "Bos grunniens",
+    "vocal": true
+   },
+   {
+    "id": "llama",
+    "name": "Llama",
+    "scientific": "Lama glama",
+    "vocal": true
+   },
+   {
+    "id": "cougar",
+    "name": "Cougar",
+    "scientific": "Puma concolor",
+    "vocal": true
+   },
+   {
+    "id": "giant_panda",
+    "name": "Giant panda",
+    "scientific": "Ailuropoda melanoleuca",
+    "vocal": true
+   },
+   {
+    "id": "red_panda",
+    "name": "Red panda",
+    "scientific": "Ailurus fulgens",
+    "vocal": true
+   },
+   {
+    "id": "condor",
+    "name": "Condor",
+    "scientific": "Vultur gryphus",
+    "vocal": false
+   },
+   {
+    "id": "bighorn_sheep",
+    "name": "Bighorn sheep",
+    "scientific": "Ovis canadensis",
+    "vocal": true
+   },
+   {
+    "id": "black_bear",
+    "name": "Black bear",
+    "scientific": "Ursus americanus",
+    "vocal": true
+   },
+   {
+    "id": "raven",
+    "name": "Raven",
+    "scientific": "Corvus corax",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "forest",
+  "name": "Forest",
+  "animals": [
+   {
+    "id": "owl",
+    "name": "Owl",
+    "scientific": "Strix aluco",
+    "vocal": true
+   },
+   {
+    "id": "wolf",
+    "name": "Wolf",
+    "scientific": "Canis lupus",
+    "vocal": true
+   },
+   {
+    "id": "brown_bear",
+    "name": "Brown bear",
+    "scientific": "Ursus arctos",
+    "vocal": true
+   },
+   {
+    "id": "red_fox",
+    "name": "Fox",
+    "scientific": "Vulpes vulpes",
+    "vocal": true
+   },
+   {
+    "id": "deer",
+    "name": "Deer",
+    "scientific": "Cervus elaphus",
+    "vocal": true
+   },
+   {
+    "id": "moose",
+    "name": "Moose",
+    "scientific": "Alces alces",
+    "vocal": true
+   },
+   {
+    "id": "wild_boar",
+    "name": "Wild boar",
+    "scientific": "Sus scrofa",
+    "vocal": true
+   },
+   {
+    "id": "squirrel",
+    "name": "Squirrel",
+    "scientific": "Sciurus vulgaris",
+    "vocal": true
+   },
+   {
+    "id": "chipmunk",
+    "name": "Chipmunk",
+    "scientific": "Tamias striatus",
+    "vocal": true
+   },
+   {
+    "id": "badger",
+    "name": "Badger",
+    "scientific": "Meles meles",
+    "vocal": true
+   },
+   {
+    "id": "hedgehog",
+    "name": "Hedgehog",
+    "scientific": "Erinaceus europaeus",
+    "vocal": true
+   },
+   {
+    "id": "porcupine",
+    "name": "Porcupine",
+    "scientific": "Erethizon dorsatum",
+    "vocal": true
+   },
+   {
+    "id": "skunk",
+    "name": "Skunk",
+    "scientific": "Mephitis mephitis",
+    "vocal": true
+   },
+   {
+    "id": "lynx",
+    "name": "Lynx",
+    "scientific": "Lynx lynx",
+    "vocal": true
+   },
+   {
+    "id": "woodpecker",
+    "name": "Woodpecker",
+    "scientific": "Dendrocopos major",
+    "vocal": true
+   },
+   {
+    "id": "cuckoo",
+    "name": "Cuckoo",
+    "scientific": "Cuculus canorus",
+    "vocal": true
+   },
+   {
+    "id": "nightingale",
+    "name": "Nightingale",
+    "scientific": "Luscinia megarhynchos",
+    "vocal": true
+   },
+   {
+    "id": "blue_jay",
+    "name": "Blue jay",
+    "scientific": "Cyanocitta cristata",
+    "vocal": true
+   },
+   {
+    "id": "cricket",
+    "name": "Cricket",
+    "scientific": "Gryllus campestris",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "jungle",
+  "name": "Jungle",
+  "animals": [
+   {
+    "id": "tiger",
+    "name": "Tiger",
+    "scientific": "Panthera tigris",
+    "vocal": true
+   },
+   {
+    "id": "gorilla",
+    "name": "Gorilla",
+    "scientific": "Gorilla gorilla",
+    "vocal": true
+   },
+   {
+    "id": "chimpanzee",
+    "name": "Chimpanzee",
+    "scientific": "Pan troglodytes",
+    "vocal": true
+   },
+   {
+    "id": "orangutan",
+    "name": "Orangutan",
+    "scientific": "Pongo pygmaeus",
+    "vocal": true
+   },
+   {
+    "id": "howler_monkey",
+    "name": "Howler monkey",
+    "scientific": "Alouatta palliata",
+    "vocal": true
+   },
+   {
+    "id": "capuchin",
+    "name": "Capuchin monkey",
+    "scientific": "Cebus capucinus",
+    "vocal": true
+   },
+   {
+    "id": "gibbon",
+    "name": "Gibbon",
+    "scientific": "Hylobates lar",
+    "vocal": true
+   },
+   {
+    "id": "lemur",
+    "name": "Lemur",
+    "scientific": "Lemur catta",
+    "vocal": true
+   },
+   {
+    "id": "jaguar",
+    "name": "Jaguar",
+    "scientific": "Panthera onca",
+    "vocal": true
+   },
+   {
+    "id": "leopard",
+    "name": "Leopard",
+    "scientific": "Panthera pardus",
+    "vocal": true
+   },
+   {
+    "id": "sloth",
+    "name": "Sloth",
+    "scientific": "Bradypus variegatus",
+    "vocal": true
+   },
+   {
+    "id": "tapir",
+    "name": "Tapir",
+    "scientific": "Tapirus terrestris",
+    "vocal": true
+   },
+   {
+    "id": "toucan",
+    "name": "Toucan",
+    "scientific": "Ramphastos toco",
+    "vocal": true
+   },
+   {
+    "id": "macaw",
+    "name": "Macaw",
+    "scientific": "Ara macao",
+    "vocal": true
+   },
+   {
+    "id": "hornbill",
+    "name": "Hornbill",
+    "scientific": "Buceros rhinoceros",
+    "vocal": true
+   },
+   {
+    "id": "cockatoo",
+    "name": "Cockatoo",
+    "scientific": "Cacatua galerita",
+    "vocal": true
+   },
+   {
+    "id": "tree_frog",
+    "name": "Tree frog",
+    "scientific": "Agalychnis callidryas",
+    "vocal": true
+   },
+   {
+    "id": "chameleon",
+    "name": "Chameleon",
+    "scientific": "Furcifer pardalis",
+    "vocal": false
+   },
+   {
+    "id": "iguana",
+    "name": "Iguana",
+    "scientific": "Iguana iguana",
+    "vocal": false
+   },
+   {
+    "id": "koala",
+    "name": "Koala",
+    "scientific": "Phascolarctos cinereus",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "dinosaur",
+  "name": "Dinosaurs",
+  "animals": [
+   {
+    "id": "t_rex",
+    "name": "T. rex",
+    "scientific": "Tyrannosaurus rex",
+    "vocal": false
+   },
+   {
+    "id": "triceratops",
+    "name": "Triceratops",
+    "scientific": "Triceratops horridus",
+    "vocal": false
+   },
+   {
+    "id": "stegosaurus",
+    "name": "Stegosaurus",
+    "scientific": "Stegosaurus stenops",
+    "vocal": false
+   },
+   {
+    "id": "brachiosaurus",
+    "name": "Brachiosaurus",
+    "scientific": "Brachiosaurus altithorax",
+    "vocal": false
+   },
+   {
+    "id": "ankylosaurus",
+    "name": "Ankylosaurus",
+    "scientific": "Ankylosaurus magniventris",
+    "vocal": false
+   },
+   {
+    "id": "pteranodon",
+    "name": "Pteranodon",
+    "scientific": "Pteranodon longiceps",
+    "vocal": false
+   },
+   {
+    "id": "plesiosaurus",
+    "name": "Plesiosaurus",
+    "scientific": "Plesiosaurus dolichodeirus",
+    "vocal": false
+   },
+   {
+    "id": "deinonychus",
+    "name": "Deinonychus",
+    "scientific": "Deinonychus antirrhopus",
+    "vocal": false
+   },
+   {
+    "id": "edmontosaurus",
+    "name": "Edmontosaurus",
+    "scientific": "Edmontosaurus",
+    "vocal": false
+   },
+   {
+    "id": "pachycephalosaurus",
+    "name": "Pachycephalosaurus",
+    "scientific": "Pachycephalosaurus wyomingensis",
+    "vocal": false
+   },
+   {
+    "id": "allosaurus",
+    "name": "Allosaurus",
+    "scientific": "Allosaurus fragilis",
+    "vocal": false
+   },
+   {
+    "id": "therizinosaurus",
+    "name": "Therizinosaurus",
+    "scientific": "Therizinosaurus cheloniformis",
+    "vocal": false
+   },
+   {
+    "id": "archaeopteryx",
+    "name": "Archaeopteryx",
+    "scientific": "Archaeopteryx lithographica",
+    "vocal": false
+   },
+   {
+    "id": "plateosaurus",
+    "name": "Plateosaurus",
+    "scientific": "Plateosaurus engelhardti",
+    "vocal": false
+   },
+   {
+    "id": "ichthyosaurus",
+    "name": "Ichthyosaurus",
+    "scientific": "Ichthyosaurus communis",
+    "vocal": false
+   }
+  ]
+ },
+ {
+  "id": "grassland",
+  "name": "Grassland",
+  "animals": [
+   {
+    "id": "lion",
+    "name": "Lion",
+    "scientific": "Panthera leo",
+    "vocal": true
+   },
+   {
+    "id": "elephant",
+    "name": "Elephant",
+    "scientific": "Loxodonta africana",
+    "vocal": true
+   },
+   {
+    "id": "giraffe",
+    "name": "Giraffe",
+    "scientific": "Giraffa camelopardalis",
+    "vocal": false
+   },
+   {
+    "id": "zebra",
+    "name": "Zebra",
+    "scientific": "Equus quagga",
+    "vocal": true
+   },
+   {
+    "id": "rhino",
+    "name": "Rhinoceros",
+    "scientific": "Ceratotherium simum",
+    "vocal": true
+   },
+   {
+    "id": "cheetah",
+    "name": "Cheetah",
+    "scientific": "Acinonyx jubatus",
+    "vocal": true
+   },
+   {
+    "id": "hyena",
+    "name": "Hyena",
+    "scientific": "Crocuta crocuta",
+    "vocal": true
+   },
+   {
+    "id": "gazelle",
+    "name": "Gazelle",
+    "scientific": "Eudorcas thomsonii",
+    "vocal": true
+   },
+   {
+    "id": "wildebeest",
+    "name": "Wildebeest",
+    "scientific": "Connochaetes taurinus",
+    "vocal": true
+   },
+   {
+    "id": "ostrich",
+    "name": "Ostrich",
+    "scientific": "Struthio camelus",
+    "vocal": true
+   },
+   {
+    "id": "warthog",
+    "name": "Warthog",
+    "scientific": "Phacochoerus africanus",
+    "vocal": true
+   },
+   {
+    "id": "baboon",
+    "name": "Baboon",
+    "scientific": "Papio anubis",
+    "vocal": true
+   },
+   {
+    "id": "cape_buffalo",
+    "name": "Buffalo",
+    "scientific": "Syncerus caffer",
+    "vocal": true
+   },
+   {
+    "id": "kangaroo",
+    "name": "Kangaroo",
+    "scientific": "Osphranter rufus",
+    "vocal": true
+   },
+   {
+    "id": "bison",
+    "name": "Bison",
+    "scientific": "Bison bison",
+    "vocal": true
+   },
+   {
+    "id": "prairie_dog",
+    "name": "Prairie dog",
+    "scientific": "Cynomys ludovicianus",
+    "vocal": true
+   },
+   {
+    "id": "kookaburra",
+    "name": "Kookaburra",
+    "scientific": "Dacelo novaeguineae",
+    "vocal": true
+   },
+   {
+    "id": "crowned_crane",
+    "name": "Crowned crane",
+    "scientific": "Balearica regulorum",
+    "vocal": true
+   },
+   {
+    "id": "grasshopper",
+    "name": "Grasshopper",
+    "scientific": "Chorthippus brunneus",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "desert",
+  "name": "Desert",
+  "animals": [
+   {
+    "id": "camel",
+    "name": "Camel",
+    "scientific": "Camelus dromedarius",
+    "vocal": true
+   },
+   {
+    "id": "meerkat",
+    "name": "Meerkat",
+    "scientific": "Suricata suricatta",
+    "vocal": true
+   },
+   {
+    "id": "rattlesnake",
+    "name": "Rattlesnake",
+    "scientific": "Crotalus atrox",
+    "vocal": true
+   },
+   {
+    "id": "coyote",
+    "name": "Coyote",
+    "scientific": "Canis latrans",
+    "vocal": true
+   },
+   {
+    "id": "fennec_fox",
+    "name": "Fennec fox",
+    "scientific": "Vulpes zerda",
+    "vocal": true
+   },
+   {
+    "id": "roadrunner",
+    "name": "Roadrunner",
+    "scientific": "Geococcyx californianus",
+    "vocal": true
+   },
+   {
+    "id": "tortoise",
+    "name": "Tortoise",
+    "scientific": "Gopherus agassizii",
+    "vocal": true
+   },
+   {
+    "id": "scorpion",
+    "name": "Scorpion",
+    "scientific": "Hadrurus arizonensis",
+    "vocal": false
+   },
+   {
+    "id": "jackrabbit",
+    "name": "Jackrabbit",
+    "scientific": "Lepus californicus",
+    "vocal": false
+   },
+   {
+    "id": "caracal",
+    "name": "Caracal",
+    "scientific": "Caracal caracal",
+    "vocal": true
+   },
+   {
+    "id": "oryx",
+    "name": "Oryx",
+    "scientific": "Oryx gazella",
+    "vocal": false
+   },
+   {
+    "id": "dingo",
+    "name": "Dingo",
+    "scientific": "Canis familiaris dingo",
+    "vocal": true
+   },
+   {
+    "id": "emu",
+    "name": "Emu",
+    "scientific": "Dromaius novaehollandiae",
+    "vocal": true
+   },
+   {
+    "id": "gila_monster",
+    "name": "Gila monster",
+    "scientific": "Heloderma suspectum",
+    "vocal": false
+   },
+   {
+    "id": "bearded_dragon",
+    "name": "Bearded dragon",
+    "scientific": "Pogona vitticeps",
+    "vocal": false
+   },
+   {
+    "id": "gecko",
+    "name": "Gecko",
+    "scientific": "Hemidactylus frenatus",
+    "vocal": true
+   },
+   {
+    "id": "javelina",
+    "name": "Javelina",
+    "scientific": "Dicotyles tajacu",
+    "vocal": true
+   },
+   {
+    "id": "vulture",
+    "name": "Vulture",
+    "scientific": "Gyps africanus",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "farm",
+  "name": "Farm",
+  "animals": [
+   {
+    "id": "cow",
+    "name": "Cow",
+    "scientific": "Bos taurus",
+    "vocal": true
+   },
+   {
+    "id": "horse",
+    "name": "Horse",
+    "scientific": "Equus caballus",
+    "vocal": true
+   },
+   {
+    "id": "pig",
+    "name": "Pig",
+    "scientific": "Sus domesticus",
+    "vocal": true
+   },
+   {
+    "id": "sheep",
+    "name": "Sheep",
+    "scientific": "Ovis aries",
+    "vocal": true
+   },
+   {
+    "id": "goat",
+    "name": "Goat",
+    "scientific": "Capra hircus",
+    "vocal": true
+   },
+   {
+    "id": "rooster",
+    "name": "Rooster",
+    "scientific": "Gallus gallus domesticus (male)",
+    "vocal": true
+   },
+   {
+    "id": "hen",
+    "name": "Hen",
+    "scientific": "Gallus gallus domesticus (female)",
+    "vocal": true
+   },
+   {
+    "id": "chick",
+    "name": "Chick",
+    "scientific": "Gallus gallus domesticus (chick)",
+    "vocal": true
+   },
+   {
+    "id": "duck",
+    "name": "Duck",
+    "scientific": "Anas platyrhynchos domesticus",
+    "vocal": true
+   },
+   {
+    "id": "goose",
+    "name": "Goose",
+    "scientific": "Anser anser domesticus",
+    "vocal": true
+   },
+   {
+    "id": "turkey",
+    "name": "Turkey",
+    "scientific": "Meleagris gallopavo",
+    "vocal": true
+   },
+   {
+    "id": "donkey",
+    "name": "Donkey",
+    "scientific": "Equus asinus",
+    "vocal": true
+   },
+   {
+    "id": "rabbit",
+    "name": "Rabbit",
+    "scientific": "Oryctolagus cuniculus",
+    "vocal": false
+   },
+   {
+    "id": "alpaca",
+    "name": "Alpaca",
+    "scientific": "Vicugna pacos",
+    "vocal": true
+   },
+   {
+    "id": "peacock",
+    "name": "Peacock",
+    "scientific": "Pavo cristatus",
+    "vocal": true
+   },
+   {
+    "id": "guinea_fowl",
+    "name": "Guinea fowl",
+    "scientific": "Numida meleagris",
+    "vocal": true
+   },
+   {
+    "id": "water_buffalo",
+    "name": "Water buffalo",
+    "scientific": "Bubalus bubalis",
+    "vocal": true
+   },
+   {
+    "id": "barn_owl",
+    "name": "Barn owl",
+    "scientific": "Tyto alba",
+    "vocal": true
+   },
+   {
+    "id": "honeybee",
+    "name": "Honeybee",
+    "scientific": "Apis mellifera",
+    "vocal": true
+   }
+  ]
+ },
+ {
+  "id": "city",
+  "name": "City",
+  "animals": [
+   {
+    "id": "dog",
+    "name": "Dog",
+    "scientific": "Canis familiaris",
+    "vocal": true
+   },
+   {
+    "id": "cat",
+    "name": "Cat",
+    "scientific": "Felis catus",
+    "vocal": true
+   },
+   {
+    "id": "pigeon",
+    "name": "Pigeon",
+    "scientific": "Columba livia",
+    "vocal": true
+   },
+   {
+    "id": "sparrow",
+    "name": "Sparrow",
+    "scientific": "Passer domesticus",
+    "vocal": true
+   },
+   {
+    "id": "crow",
+    "name": "Crow",
+    "scientific": "Corvus brachyrhynchos",
+    "vocal": true
+   },
+   {
+    "id": "raccoon",
+    "name": "Raccoon",
+    "scientific": "Procyon lotor",
+    "vocal": true
+   },
+   {
+    "id": "gray_squirrel",
+    "name": "Gray squirrel",
+    "scientific": "Sciurus carolinensis",
+    "vocal": true
+   },
+   {
+    "id": "mouse",
+    "name": "Mouse",
+    "scientific": "Mus musculus",
+    "vocal": true
+   },
+   {
+    "id": "rat",
+    "name": "Rat",
+    "scientific": "Rattus norvegicus",
+    "vocal": true
+   },
+   {
+    "id": "seagull",
+    "name": "Seagull",
+    "scientific": "Larus argentatus",
+    "vocal": true
+   },
+   {
+    "id": "robin",
+    "name": "Robin",
+    "scientific": "Turdus migratorius",
+    "vocal": true
+   },
+   {
+    "id": "blackbird",
+    "name": "Blackbird",
+    "scientific": "Turdus merula",
+    "vocal": true
+   },
+   {
+    "id": "starling",
+    "name": "Starling",
+    "scientific": "Sturnus vulgaris",
+    "vocal": true
+   },
+   {
+    "id": "magpie",
+    "name": "Magpie",
+    "scientific": "Pica pica",
+    "vocal": true
+   },
+   {
+    "id": "parakeet",
+    "name": "Parakeet",
+    "scientific": "Psittacula krameri",
+    "vocal": true
+   },
+   {
+    "id": "cardinal",
+    "name": "Cardinal",
+    "scientific": "Cardinalis cardinalis",
+    "vocal": true
+   },
+   {
+    "id": "hummingbird",
+    "name": "Hummingbird",
+    "scientific": "Calypte anna",
+    "vocal": true
+   },
+   {
+    "id": "bat",
+    "name": "Bat",
+    "scientific": "Pipistrellus pipistrellus",
+    "vocal": true
+   },
+   {
+    "id": "opossum",
+    "name": "Opossum",
+    "scientific": "Didelphis virginiana",
+    "vocal": true
+   },
+   {
+    "id": "butterfly",
+    "name": "Butterfly",
+    "scientific": "Danaus plexippus",
+    "vocal": false
+   },
+   {
+    "id": "ladybug",
+    "name": "Ladybug",
+    "scientific": "Coccinella septempunctata",
+    "vocal": false
+   },
+   {
+    "id": "snail",
+    "name": "Snail",
+    "scientific": "Cornu aspersum",
+    "vocal": false
+   }
+  ]
+ },
+ {
+  "id": "wetland",
+  "name": "River and pond",
+  "animals": [
+   {
+    "id": "frog",
+    "name": "Frog",
+    "scientific": "Pelophylax ridibundus",
+    "vocal": true
+   },
+   {
+    "id": "bullfrog",
+    "name": "Bullfrog",
+    "scientific": "Lithobates catesbeianus",
+    "vocal": true
+   },
+   {
+    "id": "toad",
+    "name": "Toad",
+    "scientific": "Bufo bufo",
+    "vocal": true
+   },
+   {
+    "id": "alligator",
+    "name": "Alligator",
+    "scientific": "Alligator mississippiensis",
+    "vocal": true
+   },
+   {
+    "id": "hippo",
+    "name": "Hippopotamus",
+    "scientific": "Hippopotamus amphibius",
+    "vocal": true
+   },
+   {
+    "id": "beaver",
+    "name": "Beaver",
+    "scientific": "Castor canadensis",
+    "vocal": true
+   },
+   {
+    "id": "river_otter",
+    "name": "River otter",
+    "scientific": "Lontra canadensis",
+    "vocal": true
+   },
+   {
+    "id": "capybara",
+    "name": "Capybara",
+    "scientific": "Hydrochoerus hydrochaeris",
+    "vocal": true
+   },
+   {
+    "id": "platypus",
+    "name": "Platypus",
+    "scientific": "Ornithorhynchus anatinus",
+    "vocal": false
+   },
+   {
+    "id": "swan",
+    "name": "Swan",
+    "scientific": "Cygnus olor",
+    "vocal": true
+   },
+   {
+    "id": "trumpeter_swan",
+    "name": "Trumpeter swan",
+    "scientific": "Cygnus buccinator",
+    "vocal": true
+   },
+   {
+    "id": "canada_goose",
+    "name": "Canada goose",
+    "scientific": "Branta canadensis",
+    "vocal": true
+   },
+   {
+    "id": "mallard",
+    "name": "Mallard",
+    "scientific": "Anas platyrhynchos",
+    "vocal": true
+   },
+   {
+    "id": "heron",
+    "name": "Heron",
+    "scientific": "Ardea herodias",
+    "vocal": true
+   },
+   {
+    "id": "flamingo",
+    "name": "Flamingo",
+    "scientific": "Phoenicopterus roseus",
+    "vocal": true
+   },
+   {
+    "id": "crane",
+    "name": "Crane",
+    "scientific": "Antigone canadensis",
+    "vocal": true
+   },
+   {
+    "id": "pelican",
+    "name": "Pelican",
+    "scientific": "Pelecanus occidentalis",
+    "vocal": false
+   },
+   {
+    "id": "kingfisher",
+    "name": "Kingfisher",
+    "scientific": "Alcedo atthis",
+    "vocal": true
+   },
+   {
+    "id": "loon",
+    "name": "Loon",
+    "scientific": "Gavia immer",
+    "vocal": true
+   },
+   {
+    "id": "turtle",
+    "name": "Turtle",
+    "scientific": "Chrysemys picta",
+    "vocal": false
+   },
+   {
+    "id": "dragonfly",
+    "name": "Dragonfly",
+    "scientific": "Sympetrum striolatum",
+    "vocal": false
+   },
+   {
+    "id": "salamander",
+    "name": "Salamander",
+    "scientific": "Salamandra salamandra",
+    "vocal": false
+   }
+  ]
+ },
+ {
+  "id": "ocean",
+  "name": "Ocean",
+  "animals": [
+   {
+    "id": "dolphin",
+    "name": "Dolphin",
+    "scientific": "Tursiops truncatus",
+    "vocal": true
+   },
+   {
+    "id": "humpback_whale",
+    "name": "Humpback whale",
+    "scientific": "Megaptera novaeangliae",
+    "vocal": true
+   },
+   {
+    "id": "orca",
+    "name": "Orca",
+    "scientific": "Orcinus orca",
+    "vocal": true
+   },
+   {
+    "id": "blue_whale",
+    "name": "Blue whale",
+    "scientific": "Balaenoptera musculus",
+    "vocal": true
+   },
+   {
+    "id": "sperm_whale",
+    "name": "Sperm whale",
+    "scientific": "Physeter macrocephalus",
+    "vocal": true
+   },
+   {
+    "id": "sea_lion",
+    "name": "Sea lion",
+    "scientific": "Zalophus californianus",
+    "vocal": true
+   },
+   {
+    "id": "gray_seal",
+    "name": "Gray seal",
+    "scientific": "Halichoerus grypus",
+    "vocal": true
+   },
+   {
+    "id": "sea_otter",
+    "name": "Sea otter",
+    "scientific": "Enhydra lutris",
+    "vocal": true
+   },
+   {
+    "id": "manatee",
+    "name": "Manatee",
+    "scientific": "Trichechus manatus",
+    "vocal": true
+   },
+   {
+    "id": "sea_turtle",
+    "name": "Sea turtle",
+    "scientific": "Chelonia mydas",
+    "vocal": false
+   },
+   {
+    "id": "shark",
+    "name": "Shark",
+    "scientific": "Carcharodon carcharias",
+    "vocal": false
+   },
+   {
+    "id": "manta_ray",
+    "name": "Manta ray",
+    "scientific": "Mobula birostris",
+    "vocal": false
+   },
+   {
+    "id": "octopus",
+    "name": "Octopus",
+    "scientific": "Octopus vulgaris",
+    "vocal": false
+   },
+   {
+    "id": "squid",
+    "name": "Squid",
+    "scientific": "Sepioteuthis sepioidea",
+    "vocal": false
+   },
+   {
+    "id": "clownfish",
+    "name": "Clownfish",
+    "scientific": "Amphiprion ocellaris",
+    "vocal": false
+   },
+   {
+    "id": "seahorse",
+    "name": "Seahorse",
+    "scientific": "Hippocampus guttulatus",
+    "vocal": false
+   },
+   {
+    "id": "pufferfish",
+    "name": "Pufferfish",
+    "scientific": "Arothron hispidus",
+    "vocal": false
+   },
+   {
+    "id": "jellyfish",
+    "name": "Jellyfish",
+    "scientific": "Pelagia noctiluca",
+    "vocal": false
+   },
+   {
+    "id": "starfish",
+    "name": "Starfish",
+    "scientific": "Asterias rubens",
+    "vocal": false
+   },
+   {
+    "id": "crab",
+    "name": "Crab",
+    "scientific": "Cancer pagurus",
+    "vocal": false
+   },
+   {
+    "id": "hermit_crab",
+    "name": "Hermit crab",
+    "scientific": "Pagurus bernhardus",
+    "vocal": false
+   },
+   {
+    "id": "lobster",
+    "name": "Lobster",
+    "scientific": "Homarus gammarus",
+    "vocal": false
+   }
+  ]
+ }
+]

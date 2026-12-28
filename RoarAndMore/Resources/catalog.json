@@ -1,0 +1,979 @@
+{
+ "habitats": [
+  {
+   "id": "ice",
+   "name": "Ice",
+   "cover": [
+    "polar_bear",
+    "arctic_fox",
+    "puffin",
+    "harp_seal",
+    "king_penguin"
+   ],
+   "animals": [
+    {
+     "id": "polar_bear",
+     "name": "Polar bear"
+    },
+    {
+     "id": "penguin",
+     "name": "Emperor penguin"
+    },
+    {
+     "id": "walrus",
+     "name": "Walrus"
+    },
+    {
+     "id": "arctic_fox",
+     "name": "Arctic fox"
+    },
+    {
+     "id": "reindeer",
+     "name": "Reindeer"
+    },
+    {
+     "id": "snowy_owl",
+     "name": "Snowy owl"
+    },
+    {
+     "id": "harp_seal",
+     "name": "Harp seal"
+    },
+    {
+     "id": "beluga",
+     "name": "Beluga whale"
+    },
+    {
+     "id": "narwhal",
+     "name": "Narwhal"
+    },
+    {
+     "id": "musk_ox",
+     "name": "Musk ox"
+    },
+    {
+     "id": "husky",
+     "name": "Husky"
+    },
+    {
+     "id": "puffin",
+     "name": "Puffin"
+    },
+    {
+     "id": "arctic_hare",
+     "name": "Arctic hare"
+    },
+    {
+     "id": "ptarmigan",
+     "name": "Ptarmigan"
+    },
+    {
+     "id": "king_penguin",
+     "name": "King penguin"
+    },
+    {
+     "id": "arctic_tern",
+     "name": "Arctic tern"
+    }
+   ]
+  },
+  {
+   "id": "mountain",
+   "name": "Mountains",
+   "cover": [
+    "red_panda",
+    "giant_panda",
+    "marmot",
+    "snow_leopard",
+    "black_bear"
+   ],
+   "animals": [
+    {
+     "id": "snow_leopard",
+     "name": "Snow leopard"
+    },
+    {
+     "id": "mountain_goat",
+     "name": "Mountain goat"
+    },
+    {
+     "id": "bald_eagle",
+     "name": "Bald eagle"
+    },
+    {
+     "id": "golden_eagle",
+     "name": "Golden eagle"
+    },
+    {
+     "id": "ibex",
+     "name": "Ibex"
+    },
+    {
+     "id": "marmot",
+     "name": "Marmot"
+    },
+    {
+     "id": "pika",
+     "name": "Pika"
+    },
+    {
+     "id": "yak",
+     "name": "Yak"
+    },
+    {
+     "id": "llama",
+     "name": "Llama"
+    },
+    {
+     "id": "cougar",
+     "name": "Cougar"
+    },
+    {
+     "id": "giant_panda",
+     "name": "Giant panda"
+    },
+    {
+     "id": "red_panda",
+     "name": "Red panda"
+    },
+    {
+     "id": "condor",
+     "name": "Condor"
+    },
+    {
+     "id": "bighorn_sheep",
+     "name": "Bighorn sheep"
+    },
+    {
+     "id": "black_bear",
+     "name": "Black bear"
+    },
+    {
+     "id": "raven",
+     "name": "Raven"
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "name": "Forest",
+   "cover": [
+    "red_fox",
+    "deer",
+    "hedgehog",
+    "wolf",
+    "squirrel"
+   ],
+   "animals": [
+    {
+     "id": "owl",
+     "name": "Owl"
+    },
+    {
+     "id": "wolf",
+     "name": "Wolf"
+    },
+    {
+     "id": "brown_bear",
+     "name": "Brown bear"
+    },
+    {
+     "id": "red_fox",
+     "name": "Fox"
+    },
+    {
+     "id": "deer",
+     "name": "Deer"
+    },
+    {
+     "id": "moose",
+     "name": "Moose"
+    },
+    {
+     "id": "wild_boar",
+     "name": "Wild boar"
+    },
+    {
+     "id": "squirrel",
+     "name": "Squirrel"
+    },
+    {
+     "id": "chipmunk",
+     "name": "Chipmunk"
+    },
+    {
+     "id": "badger",
+     "name": "Badger"
+    },
+    {
+     "id": "hedgehog",
+     "name": "Hedgehog"
+    },
+    {
+     "id": "porcupine",
+     "name": "Porcupine"
+    },
+    {
+     "id": "skunk",
+     "name": "Skunk"
+    },
+    {
+     "id": "lynx",
+     "name": "Lynx"
+    },
+    {
+     "id": "woodpecker",
+     "name": "Woodpecker"
+    },
+    {
+     "id": "cuckoo",
+     "name": "Cuckoo"
+    },
+    {
+     "id": "nightingale",
+     "name": "Nightingale"
+    },
+    {
+     "id": "blue_jay",
+     "name": "Blue jay"
+    },
+    {
+     "id": "cricket",
+     "name": "Cricket"
+    }
+   ]
+  },
+  {
+   "id": "jungle",
+   "name": "Jungle",
+   "cover": [
+    "tiger",
+    "tree_frog",
+    "toucan",
+    "lemur",
+    "gorilla"
+   ],
+   "animals": [
+    {
+     "id": "tiger",
+     "name": "Tiger"
+    },
+    {
+     "id": "gorilla",
+     "name": "Gorilla"
+    },
+    {
+     "id": "chimpanzee",
+     "name": "Chimpanzee"
+    },
+    {
+     "id": "orangutan",
+     "name": "Orangutan"
+    },
+    {
+     "id": "howler_monkey",
+     "name": "Howler monkey"
+    },
+    {
+     "id": "capuchin",
+     "name": "Capuchin monkey"
+    },
+    {
+     "id": "gibbon",
+     "name": "Gibbon"
+    },
+    {
+     "id": "lemur",
+     "name": "Lemur"
+    },
+    {
+     "id": "jaguar",
+     "name": "Jaguar"
+    },
+    {
+     "id": "leopard",
+     "name": "Leopard"
+    },
+    {
+     "id": "sloth",
+     "name": "Sloth"
+    },
+    {
+     "id": "tapir",
+     "name": "Tapir"
+    },
+    {
+     "id": "toucan",
+     "name": "Toucan"
+    },
+    {
+     "id": "macaw",
+     "name": "Macaw"
+    },
+    {
+     "id": "hornbill",
+     "name": "Hornbill"
+    },
+    {
+     "id": "cockatoo",
+     "name": "Cockatoo"
+    },
+    {
+     "id": "tree_frog",
+     "name": "Tree frog"
+    },
+    {
+     "id": "chameleon",
+     "name": "Chameleon"
+    },
+    {
+     "id": "iguana",
+     "name": "Iguana"
+    },
+    {
+     "id": "koala",
+     "name": "Koala"
+    }
+   ]
+  },
+  {
+   "id": "dinosaur",
+   "name": "Dinosaurs",
+   "cover": [
+    "triceratops",
+    "stegosaurus",
+    "brachiosaurus",
+    "t_rex",
+    "ankylosaurus"
+   ],
+   "animals": [
+    {
+     "id": "t_rex",
+     "name": "T. rex"
+    },
+    {
+     "id": "triceratops",
+     "name": "Triceratops"
+    },
+    {
+     "id": "stegosaurus",
+     "name": "Stegosaurus"
+    },
+    {
+     "id": "brachiosaurus",
+     "name": "Brachiosaurus"
+    },
+    {
+     "id": "ankylosaurus",
+     "name": "Ankylosaurus"
+    },
+    {
+     "id": "pteranodon",
+     "name": "Pteranodon"
+    },
+    {
+     "id": "plesiosaurus",
+     "name": "Plesiosaurus"
+    },
+    {
+     "id": "deinonychus",
+     "name": "Deinonychus"
+    },
+    {
+     "id": "edmontosaurus",
+     "name": "Edmontosaurus"
+    },
+    {
+     "id": "pachycephalosaurus",
+     "name": "Pachycephalosaurus"
+    },
+    {
+     "id": "allosaurus",
+     "name": "Allosaurus"
+    },
+    {
+     "id": "therizinosaurus",
+     "name": "Therizinosaurus"
+    },
+    {
+     "id": "archaeopteryx",
+     "name": "Archaeopteryx"
+    },
+    {
+     "id": "plateosaurus",
+     "name": "Plateosaurus"
+    },
+    {
+     "id": "ichthyosaurus",
+     "name": "Ichthyosaurus"
+    }
+   ]
+  },
+  {
+   "id": "grassland",
+   "name": "Grassland",
+   "cover": [
+    "lion",
+    "elephant",
+    "giraffe",
+    "zebra",
+    "kangaroo"
+   ],
+   "animals": [
+    {
+     "id": "lion",
+     "name": "Lion"
+    },
+    {
+     "id": "elephant",
+     "name": "Elephant"
+    },
+    {
+     "id": "giraffe",
+     "name": "Giraffe"
+    },
+    {
+     "id": "zebra",
+     "name": "Zebra"
+    },
+    {
+     "id": "rhino",
+     "name": "Rhinoceros"
+    },
+    {
+     "id": "cheetah",
+     "name": "Cheetah"
+    },
+    {
+     "id": "hyena",
+     "name": "Hyena"
+    },
+    {
+     "id": "gazelle",
+     "name": "Gazelle"
+    },
+    {
+     "id": "wildebeest",
+     "name": "Wildebeest"
+    },
+    {
+     "id": "ostrich",
+     "name": "Ostrich"
+    },
+    {
+     "id": "warthog",
+     "name": "Warthog"
+    },
+    {
+     "id": "baboon",
+     "name": "Baboon"
+    },
+    {
+     "id": "cape_buffalo",
+     "name": "Buffalo"
+    },
+    {
+     "id": "kangaroo",
+     "name": "Kangaroo"
+    },
+    {
+     "id": "bison",
+     "name": "Bison"
+    },
+    {
+     "id": "prairie_dog",
+     "name": "Prairie dog"
+    },
+    {
+     "id": "kookaburra",
+     "name": "Kookaburra"
+    },
+    {
+     "id": "crowned_crane",
+     "name": "Crowned crane"
+    },
+    {
+     "id": "grasshopper",
+     "name": "Grasshopper"
+    }
+   ]
+  },
+  {
+   "id": "desert",
+   "name": "Desert",
+   "cover": [
+    "camel",
+    "meerkat",
+    "fennec_fox",
+    "tortoise",
+    "roadrunner"
+   ],
+   "animals": [
+    {
+     "id": "camel",
+     "name": "Camel"
+    },
+    {
+     "id": "meerkat",
+     "name": "Meerkat"
+    },
+    {
+     "id": "rattlesnake",
+     "name": "Rattlesnake"
+    },
+    {
+     "id": "coyote",
+     "name": "Coyote"
+    },
+    {
+     "id": "fennec_fox",
+     "name": "Fennec fox"
+    },
+    {
+     "id": "roadrunner",
+     "name": "Roadrunner"
+    },
+    {
+     "id": "tortoise",
+     "name": "Tortoise"
+    },
+    {
+     "id": "scorpion",
+     "name": "Scorpion"
+    },
+    {
+     "id": "jackrabbit",
+     "name": "Jackrabbit"
+    },
+    {
+     "id": "caracal",
+     "name": "Caracal"
+    },
+    {
+     "id": "oryx",
+     "name": "Oryx"
+    },
+    {
+     "id": "dingo",
+     "name": "Dingo"
+    },
+    {
+     "id": "emu",
+     "name": "Emu"
+    },
+    {
+     "id": "gila_monster",
+     "name": "Gila monster"
+    },
+    {
+     "id": "bearded_dragon",
+     "name": "Bearded dragon"
+    },
+    {
+     "id": "gecko",
+     "name": "Gecko"
+    },
+    {
+     "id": "javelina",
+     "name": "Javelina"
+    },
+    {
+     "id": "vulture",
+     "name": "Vulture"
+    }
+   ]
+  },
+  {
+   "id": "farm",
+   "name": "Farm",
+   "cover": [
+    "cow",
+    "pig",
+    "sheep",
+    "horse",
+    "rooster"
+   ],
+   "animals": [
+    {
+     "id": "cow",
+     "name": "Cow"
+    },
+    {
+     "id": "horse",
+     "name": "Horse"
+    },
+    {
+     "id": "pig",
+     "name": "Pig"
+    },
+    {
+     "id": "sheep",
+     "name": "Sheep"
+    },
+    {
+     "id": "goat",
+     "name": "Goat"
+    },
+    {
+     "id": "rooster",
+     "name": "Rooster"
+    },
+    {
+     "id": "hen",
+     "name": "Hen"
+    },
+    {
+     "id": "chick",
+     "name": "Chick"
+    },
+    {
+     "id": "duck",
+     "name": "Duck"
+    },
+    {
+     "id": "goose",
+     "name": "Goose"
+    },
+    {
+     "id": "turkey",
+     "name": "Turkey"
+    },
+    {
+     "id": "donkey",
+     "name": "Donkey"
+    },
+    {
+     "id": "rabbit",
+     "name": "Rabbit"
+    },
+    {
+     "id": "alpaca",
+     "name": "Alpaca"
+    },
+    {
+     "id": "peacock",
+     "name": "Peacock"
+    },
+    {
+     "id": "guinea_fowl",
+     "name": "Guinea fowl"
+    },
+    {
+     "id": "water_buffalo",
+     "name": "Water buffalo"
+    },
+    {
+     "id": "barn_owl",
+     "name": "Barn owl"
+    },
+    {
+     "id": "honeybee",
+     "name": "Honeybee"
+    }
+   ]
+  },
+  {
+   "id": "city",
+   "name": "City",
+   "cover": [
+    "cat",
+    "dog",
+    "robin",
+    "raccoon",
+    "butterfly"
+   ],
+   "animals": [
+    {
+     "id": "dog",
+     "name": "Dog"
+    },
+    {
+     "id": "cat",
+     "name": "Cat"
+    },
+    {
+     "id": "pigeon",
+     "name": "Pigeon"
+    },
+    {
+     "id": "sparrow",
+     "name": "Sparrow"
+    },
+    {
+     "id": "crow",
+     "name": "Crow"
+    },
+    {
+     "id": "raccoon",
+     "name": "Raccoon"
+    },
+    {
+     "id": "gray_squirrel",
+     "name": "Gray squirrel"
+    },
+    {
+     "id": "mouse",
+     "name": "Mouse"
+    },
+    {
+     "id": "rat",
+     "name": "Rat"
+    },
+    {
+     "id": "seagull",
+     "name": "Seagull"
+    },
+    {
+     "id": "robin",
+     "name": "Robin"
+    },
+    {
+     "id": "blackbird",
+     "name": "Blackbird"
+    },
+    {
+     "id": "starling",
+     "name": "Starling"
+    },
+    {
+     "id": "magpie",
+     "name": "Magpie"
+    },
+    {
+     "id": "parakeet",
+     "name": "Parakeet"
+    },
+    {
+     "id": "cardinal",
+     "name": "Cardinal"
+    },
+    {
+     "id": "hummingbird",
+     "name": "Hummingbird"
+    },
+    {
+     "id": "bat",
+     "name": "Bat"
+    },
+    {
+     "id": "opossum",
+     "name": "Opossum"
+    },
+    {
+     "id": "butterfly",
+     "name": "Butterfly"
+    },
+    {
+     "id": "ladybug",
+     "name": "Ladybug"
+    },
+    {
+     "id": "snail",
+     "name": "Snail"
+    }
+   ]
+  },
+  {
+   "id": "wetland",
+   "name": "River and pond",
+   "cover": [
+    "frog",
+    "flamingo",
+    "turtle",
+    "river_otter",
+    "kingfisher"
+   ],
+   "animals": [
+    {
+     "id": "frog",
+     "name": "Frog"
+    },
+    {
+     "id": "bullfrog",
+     "name": "Bullfrog"
+    },
+    {
+     "id": "toad",
+     "name": "Toad"
+    },
+    {
+     "id": "alligator",
+     "name": "Alligator"
+    },
+    {
+     "id": "hippo",
+     "name": "Hippopotamus"
+    },
+    {
+     "id": "beaver",
+     "name": "Beaver"
+    },
+    {
+     "id": "river_otter",
+     "name": "River otter"
+    },
+    {
+     "id": "capybara",
+     "name": "Capybara"
+    },
+    {
+     "id": "platypus",
+     "name": "Platypus"
+    },
+    {
+     "id": "swan",
+     "name": "Swan"
+    },
+    {
+     "id": "trumpeter_swan",
+     "name": "Trumpeter swan"
+    },
+    {
+     "id": "canada_goose",
+     "name": "Canada goose"
+    },
+    {
+     "id": "mallard",
+     "name": "Mallard"
+    },
+    {
+     "id": "heron",
+     "name": "Heron"
+    },
+    {
+     "id": "flamingo",
+     "name": "Flamingo"
+    },
+    {
+     "id": "crane",
+     "name": "Crane"
+    },
+    {
+     "id": "pelican",
+     "name": "Pelican"
+    },
+    {
+     "id": "kingfisher",
+     "name": "Kingfisher"
+    },
+    {
+     "id": "loon",
+     "name": "Loon"
+    },
+    {
+     "id": "turtle",
+     "name": "Turtle"
+    },
+    {
+     "id": "dragonfly",
+     "name": "Dragonfly"
+    },
+    {
+     "id": "salamander",
+     "name": "Salamander"
+    }
+   ]
+  },
+  {
+   "id": "ocean",
+   "name": "Ocean",
+   "cover": [
+    "dolphin",
+    "clownfish",
+    "sea_turtle",
+    "sea_otter",
+    "octopus"
+   ],
+   "animals": [
+    {
+     "id": "dolphin",
+     "name": "Dolphin"
+    },
+    {
+     "id": "humpback_whale",
+     "name": "Humpback whale"
+    },
+    {
+     "id": "orca",
+     "name": "Orca"
+    },
+    {
+     "id": "blue_whale",
+     "name": "Blue whale"
+    },
+    {
+     "id": "sperm_whale",
+     "name": "Sperm whale"
+    },
+    {
+     "id": "sea_lion",
+     "name": "Sea lion"
+    },
+    {
+     "id": "gray_seal",
+     "name": "Gray seal"
+    },
+    {
+     "id": "sea_otter",
+     "name": "Sea otter"
+    },
+    {
+     "id": "manatee",
+     "name": "Manatee"
+    },
+    {
+     "id": "sea_turtle",
+     "name": "Sea turtle"
+    },
+    {
+     "id": "shark",
+     "name": "Shark"
+    },
+    {
+     "id": "manta_ray",
+     "name": "Manta ray"
+    },
+    {
+     "id": "octopus",
+     "name": "Octopus"
+    },
+    {
+     "id": "squid",
+     "name": "Squid"
+    },
+    {
+     "id": "clownfish",
+     "name": "Clownfish"
+    },
+    {
+     "id": "seahorse",
+     "name": "Seahorse"
+    },
+    {
+     "id": "pufferfish",
+     "name": "Pufferfish"
+    },
+    {
+     "id": "jellyfish",
+     "name": "Jellyfish"
+    },
+    {
+     "id": "starfish",
+     "name": "Starfish"
+    },
+    {
+     "id": "crab",
+     "name": "Crab"
+    },
+    {
+     "id": "hermit_crab",
+     "name": "Hermit crab"
+    },
+    {
+     "id": "lobster",
+     "name": "Lobster"
+    }
+   ]
+  }
+ ]
+}
