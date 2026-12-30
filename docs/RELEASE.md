@@ -89,7 +89,7 @@ For a later upload raise `MARKETING_VERSION`; Xcode raises the build number itse
 - [ ] Set the device to silent. Animals should still be heard.
 - [ ] Turn on airplane mode and use the app.
 - [ ] Turn on VoiceOver and open one place.
-- [ ] Choose the build, choose "Manually release this version", then Add for Review.
+- [ ] Choose the build, choose "Automatically release this version", then Add for Review. It goes on sale as soon as Apple approves it.
 
 ## Before every release
 

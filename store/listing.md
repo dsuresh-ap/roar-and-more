@@ -30,15 +30,6 @@ GENTLE BY DESIGN
 HONEST ABOUT SOUNDS
 Quiet animals have a gentle sound from the place they live, and a few animals say their name instead. Nobody knows how dinosaurs sounded, so they are drawings with made-up calls. The page for grown-ups says which is which, and credits every photo and recording.
 
-FOR PARENTS
-• No ads, no purchases and no accounts
-• No links out of the app
-• Collects no data
-• Works without the internet
-• Works with VoiceOver, Reduce Motion and a keyboard
-
-Animal names are in English. Photo and sound credits: github.com/dsuresh-ap/roar-and-more/blob/main/CREDITS.md
-
 ## Keywords
 toddler,baby,preschool,zoo,farm,dinosaur,lion,cow,dog,cat,jungle,ocean,safari,learn,names,offline
 
