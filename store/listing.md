@@ -86,3 +86,13 @@ Apple's safe area while checking, but never upload those. Shown on iOS and iPadO
 |---|---|---|
 | `creative/header.png` | 3840 x 1646 | Header |
 | `creative/search.png` | 3840 x 2560 | Search Results |
+
+## App previews
+28 seconds of one scripted session, filmed in the iOS Simulator. The app's own music, recordings and voice were laid under the picture
+afterwards, and a pale dot marks the finger. The cover picture is the lion, at 21.5 seconds. The files are in App Store Connect and too large for git, so
+`store/previews/` is ignored.
+
+| File | Size | App Store Connect slots |
+|---|---|---|
+| `previews/iphone.mp4` | 886 x 1920 | iPhone large, iPhone medium, iPhone Duo |
+| `previews/ipad-13.mp4` | 1600 x 1200 | iPad 13-inch |
