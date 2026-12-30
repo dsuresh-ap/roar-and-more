@@ -27,7 +27,9 @@ nonisolated struct ScrollModel {
 
     func clamped(_ value: CGFloat) -> CGFloat { min(max(value, 0), max(limit, 0)) }
 
+    /// Settles at once, letting go of any drag.
     mutating func jump(to value: CGFloat) {
+        isDragging = false
         offset = clamped(value)
         velocity = 0
         target = nil

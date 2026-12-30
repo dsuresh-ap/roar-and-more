@@ -6,3 +6,4 @@ build/
 *.xcresult
 .claude/settings.local.json
 __pycache__/
+store/previews/

@@ -7,7 +7,10 @@ final class HabitatScene: StageScene {
     private var cards: [AnimalCard] = []
     private var previous: PressTarget?
     private var following: PressTarget?
-    private var focus: Int
+    /// The animal to keep in view when the screen is rebuilt.
+    private var focus = 0
+    /// What the last layout was made for, and where it left the animals.
+    private var placed: (layout: AnimalLayout, size: CGSize, insets: SafeInsets, offset: CGFloat)?
 
     private var isSingle: Bool { stage.preferences.layout == .single }
     /// A phone on its side: arrows go beside the animal to leave it more height.
@@ -16,11 +19,13 @@ final class HabitatScene: StageScene {
     init(stage: Stage, habitat: Habitat) {
         self.habitat = habitat
         band = Landscape.shared.band(habitat.id)
-        focus = 0
         super.init(stage: stage)
     }
 
     override func layout() {
+        updateFocus()
+        let before = placed
+        let offset = scroll.offset
         cards.removeAll()
         previous = nil
         following = nil
@@ -32,6 +37,10 @@ final class HabitatScene: StageScene {
         coveredBottom = hill
         addScenery(hill: hill)
         if isSingle { layoutSingle() } else { layoutGrid() }
+        let layout = stage.preferences.layout
+        // Switching between sounds and names moves nothing, so the grid stays exactly where it was.
+        if !isSingle, let before, before.layout == layout, before.size == size, before.insets == insets { scroll.jump(to: offset) }
+        placed = (layout, size, insets, scroll.offset)
         addBar()
     }
 
@@ -95,18 +104,24 @@ final class HabitatScene: StageScene {
 
     private func choose(_ layout: AnimalLayout) {
         guard stage.preferences.layout != layout else { return }
-        if isSingle {
-            focus = scroll.pageIndex
-        } else {
-            // Keep the animal nearest the top of the screen in view.
-            focus = cards.firstIndex { content.convert($0.position, to: self).y < -coveredTop } ?? 0
-        }
         stage.preferences.layout = layout
         stage.voice.stop()
         rebuild()
     }
 
     // MARK: Animals
+
+    /// Notes which animal the child is looking at. Called while the old cards are still in place.
+    private func updateFocus() {
+        guard let placed else { return }
+        if placed.layout == .single {
+            focus = scroll.pageIndex
+        } else if scroll.offset != placed.offset {
+            // The animal nearest the top. Without scrolling the old one still counts,
+            // so turning the device there and back doesn't creep up the grid.
+            focus = cards.firstIndex { content.convert($0.position, to: self).y < -coveredTop } ?? 0
+        }
+    }
 
     private func layoutGrid() {
         axis = .vertical

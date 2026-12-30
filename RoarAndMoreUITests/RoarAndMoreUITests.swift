@@ -172,14 +172,19 @@ final class RoarAndMoreUITests: XCTestCase {
         press(button("animal-horse"))
         wait(for: button("animal-horse"), status: "Playing sound")
 
+        press(button("press-name"))
+        expectToBeCentred("animal-horse")
+        press(button("animal-horse"))
+        wait(for: button("animal-horse"), status: "Saying name")
+
         press(button("layout-grid"))
         XCTAssertTrue(button("animal-horse").waitForExistence(timeout: 5), "The grid should keep the same animal in view")
     }
 
     @MainActor private func expectToBeCentred(_ id: String, file: StaticString = #filePath, line: UInt = #line) {
         let element = button(id)
-        let middle = app.windows.firstMatch.frame.midX
-        let centred = eventually(within: 6) { element.exists && abs(element.frame.midX - middle) < 6 }
+        let window = app.windows.firstMatch
+        let centred = eventually(within: 6) { element.exists && abs(element.frame.midX - window.frame.midX) < 6 }
         XCTAssertTrue(centred, "\(id) isn't in the middle", file: file, line: line)
     }
 
@@ -248,6 +253,16 @@ final class RoarAndMoreUITests: XCTestCase {
                 XCTAssertTrue(app.frame.contains(button(id).frame.insetBy(dx: 2, dy: 2)) || id == "animal-cow", "\(id) is off screen")
             }
             snapshot(orientation == .portrait ? "portrait" : "landscape")
+        }
+
+        press(button("layout-single"))
+        press(button("next"))
+        expectToBeCentred("animal-horse")
+        for orientation in [UIDeviceOrientation.landscapeLeft, .portrait] {
+            XCUIDevice.shared.orientation = orientation
+            let window = app.windows.firstMatch
+            XCTAssertTrue(eventually(within: 6) { (window.frame.width > window.frame.height) == orientation.isLandscape }, "The screen didn't turn")
+            expectToBeCentred("animal-horse")
         }
     }
     #endif
