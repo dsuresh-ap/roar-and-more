@@ -22,12 +22,22 @@ The first release is for iPhone and iPad. The Mac version can follow: see the en
 
 **Photos and recordings.** Creative Commons Attribution allows use in an app if each work has its author, source, licence, the
 licence's address and a note that it was changed. The credits page has all five. On December 27, 2026 we compared the
-licences in `credits.json` with the sources: 344 of 351 match.
-The website refused to show our script the other seven photos. Open each and check that the licence still matches:
-[donkey](https://www.inaturalist.org/photos/266668199), [gray squirrel](https://www.inaturalist.org/photos/452280117),
-[javelina](https://www.inaturalist.org/photos/352605671), [pig](https://www.inaturalist.org/photos/267631414),
-[rat](https://www.inaturalist.org/photos/1937464), [robin](https://www.inaturalist.org/photos/111891996) and
-[salamander](https://www.inaturalist.org/photos/159805189).
+licences in `credits.json` with the sources: 344 of 351 match. The other seven are photos that iNaturalist copied from
+Wikimedia Commons or Flickr. On December 31, 2026 we checked them against iNaturalist's API and the original pages. All seven
+are allowed. Five credits were wrong, because iNaturalist shows only "CC BY" and we had written version 4.0. They now name
+the original page:
+
+| Photo | Original | Licence there | Result |
+| --- | --- | --- | --- |
+| Donkey | [Commons](https://commons.wikimedia.org/wiki/File:Donkey_%28Equus_asinus%29._Apr_8_2012,_Germany.jpg) | CC BY 2.0 | Was CC BY 4.0. Corrected. |
+| Gray squirrel | [Commons](https://commons.wikimedia.org/wiki/File:Eastern_Grey_Squirrel.jpg) | CC BY 3.0 | Was CC BY 4.0, by BirdPhotos.com. Corrected, and Tom Friedel is now named. |
+| Javelina | [Commons](https://commons.wikimedia.org/wiki/File:JAVELINA_%28Pecari_tajacu%29_%283-23-14%29_patagonia-sonoita_creek_preserve,_scc,_az_%2813366148453%29.jpg) | CC0 | Credit kept. iNaturalist says public domain. |
+| Pig | [Commons](https://commons.wikimedia.org/wiki/File:Pig_8907.JPG) | Public domain | Matches. |
+| Rat | [Flickr](https://www.flickr.com/photos/m-a-r-t-i-n/16502748592/) | CC BY 2.0 | Was CC BY 4.0. Corrected. |
+| Robin | [Flickr](https://www.flickr.com/photos/52450054@N04/41357621911/) | CC BY 2.0 | Was CC BY 4.0. Corrected. |
+| Salamander | [Flickr](https://www.flickr.com/photos/42244964@N03/51256920647/) | CC BY 2.0 | Was CC BY 4.0. Corrected. |
+
+The build of version 1.0 sent to App Review has the five old credits. The photos in it are all allowed.
 
 **Age-signal laws.** From January 1, 2027, California's Digital Age Assurance Act has app developers ask for an age signal when
 an app is downloaded or launched. Texas (SB 2420) has a similar duty. `AgeSignal.swift` asks at launch only where iOS says the
