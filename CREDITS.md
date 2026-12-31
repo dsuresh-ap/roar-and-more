@@ -72,7 +72,7 @@ Cropped to a square and resized. The dinosaurs are drawings, set on a plain back
 | Dingo | [Canis familiaris dingo (iNaturalist photo 473293340)](https://www.inaturalist.org/photos/473293340) | jonathon love | CC BY 4.0 |
 | Dog | [Callie the golden retriever puppy](https://commons.wikimedia.org/wiki/File:Callie_the_golden_retriever_puppy.jpg) | MichaelMcPhee | CC BY 3.0 |
 | Dolphin | [Anim1069 - Flickr - NOAA Photo Library (cropped)](https://commons.wikimedia.org/wiki/File:Anim1069_-_Flickr_-_NOAA_Photo_Library_%28cropped%29.jpg) | NOAA Photo Library | Public domain |
-| Donkey | [Equus asinus (iNaturalist photo 266668199)](https://www.inaturalist.org/photos/266668199) | Angela Marie | CC BY 4.0 |
+| Donkey | [Donkey (Equus asinus). Apr 8 2012, Germany](https://commons.wikimedia.org/wiki/File:Donkey_%28Equus_asinus%29._Apr_8_2012,_Germany.jpg) | Angela Marie | CC BY 2.0 |
 | Dragonfly | [Pachydiplax longipennis (iNaturalist photo 76010383)](https://www.inaturalist.org/photos/76010383) | Shawn Taylor | CC BY 4.0 |
 | Duck | [Anas platyrhynchos domesticus (iNaturalist photo 168446300)](https://www.inaturalist.org/photos/168446300) | James M. Maley | CC BY 4.0 |
 | Edmontosaurus | [202002 Edmontosaurus (Togo picture gallery)](https://commons.wikimedia.org/wiki/File:202002_Edmontosaurus.svg) | DataBase Center for Life Science (DBCLS) | CC BY 4.0 |
@@ -95,7 +95,7 @@ Cropped to a square and resized. The dinosaurs are drawings, set on a plain back
 | Gorilla | [Mountain Gorilla (iNaturalist observation 396148438)](https://www.inaturalist.org/observations/396148438) | Sara Navarro | CC BY 4.0 |
 | Grasshopper | [Common Field Grasshopper (iNaturalist observation 230966380)](https://www.inaturalist.org/observations/230966380) | Rupert Lees | CC BY 4.0 |
 | Gray seal | [Halichoerus grypus (iNaturalist photo 346978996)](https://www.inaturalist.org/photos/346978996) | Lars Willighagen | CC BY 4.0 |
-| Gray squirrel | [Sciurus carolinensis (iNaturalist photo 452280117)](https://www.inaturalist.org/photos/452280117) | BirdPhotos.com | CC BY 4.0 |
+| Gray squirrel | [Eastern Grey Squirrel](https://commons.wikimedia.org/wiki/File:Eastern_Grey_Squirrel.jpg) | Tom Friedel, BirdPhotos.com | CC BY 3.0 |
 | Guinea fowl | [Numida meleagris (iNaturalist photo 563684147)](https://www.inaturalist.org/photos/563684147) | Darren Obbard | CC BY 4.0 |
 | Harp seal | [Harp Seal (iNaturalist observation 85689225)](https://www.inaturalist.org/observations/85689225) | Doug Suitor | CC BY 4.0 |
 | Hedgehog | [Common Hedgehog (iNaturalist observation 121297251)](https://www.inaturalist.org/observations/121297251) | Justin Cormack | CC BY 4.0 |
@@ -170,7 +170,7 @@ Cropped to a square and resized. The dinosaurs are drawings, set on a plain back
 | Puffin | [Atlantic Puffin (iNaturalist observation 188402991)](https://www.inaturalist.org/observations/188402991) | nbasargin | CC BY 4.0 |
 | Rabbit | [Oryctolagus cuniculus (iNaturalist photo 214613218)](https://www.inaturalist.org/photos/214613218) | Yves Bas | CC BY 4.0 |
 | Raccoon | [Procyon lotor (iNaturalist photo 202730552)](https://www.inaturalist.org/photos/202730552) | John Krampl | CC BY 4.0 |
-| Rat | [Rattus norvegicus (iNaturalist photo 1937464)](https://www.inaturalist.org/photos/1937464) | Martin Cooper | CC BY 4.0 |
+| Rat | [2/115 A Mouse](https://www.flickr.com/photos/m-a-r-t-i-n/16502748592/) | Martin Cooper | CC BY 2.0 |
 | Rattlesnake | [Crotalus atrox (iNaturalist photo 292434278)](https://www.inaturalist.org/photos/292434278) | Logan J.L. Bradley | CC BY 4.0 |
 | Raven | [Common Raven (iNaturalist observation 200426553)](https://www.inaturalist.org/observations/200426553) | Jeremiah Degenhardt | CC BY 4.0 |
 | Red panda | [Red Panda (iNaturalist observation 32237967)](https://www.inaturalist.org/observations/32237967) | wild_wind | CC BY 4.0 |
@@ -178,9 +178,9 @@ Cropped to a square and resized. The dinosaurs are drawings, set on a plain back
 | Rhinoceros | [Southern White Rhinoceros (iNaturalist observation 78493987)](https://www.inaturalist.org/observations/78493987) | anasacuta | CC BY 4.0 |
 | River otter | [Lontra canadensis (iNaturalist photo 115358200)](https://www.inaturalist.org/photos/115358200) | Blair Dudeck | CC BY 4.0 |
 | Roadrunner | [Geococcyx californianus (iNaturalist photo 173823589)](https://www.inaturalist.org/photos/173823589) | Steven Smethurst | CC0 1.0 |
-| Robin | [Turdus migratorius (iNaturalist photo 111891996)](https://www.inaturalist.org/photos/111891996) | Judy Gallagher | CC BY 4.0 |
+| Robin | [American Robin - Turdus migratorius, Veteran's Memorial Park, Woodbridge, Virginia](https://www.flickr.com/photos/52450054@N04/41357621911/) | Judy Gallagher | CC BY 2.0 |
 | Rooster | [Gallus gallus domesticus (iNaturalist photo 356160890)](https://www.inaturalist.org/photos/356160890) | Jonathan Layman | CC BY 4.0 |
-| Salamander | [Salamandra salamandra (iNaturalist photo 159805189)](https://www.inaturalist.org/photos/159805189) | Frank Vassen | CC BY 4.0 |
+| Salamander | [Feuersalamander (Salamander salamandra), Rocherath, Ostbelgien](https://www.flickr.com/photos/42244964@N03/51256920647/) | Frank Vassen | CC BY 2.0 |
 | Scorpion | [Hadrurus arizonensis (iNaturalist photo 325536838)](https://www.inaturalist.org/photos/325536838) | Dylan C Thomas | CC0 1.0 |
 | Sea lion | [Zalophus californianus (iNaturalist photo 203600393)](https://www.inaturalist.org/photos/203600393) | Jonathan Eisen | CC BY 4.0 |
 | Sea otter | [Enhydra lutris (iNaturalist photo 599942815)](https://www.inaturalist.org/photos/599942815) | Devon Bradley | CC BY 4.0 |

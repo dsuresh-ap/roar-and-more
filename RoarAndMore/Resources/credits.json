@@ -532,9 +532,9 @@
   },
   "donkey": {
    "author": "Angela Marie",
-   "license": "CC BY 4.0",
-   "source": "https://www.inaturalist.org/photos/266668199",
-   "title": "Equus asinus (iNaturalist photo 266668199)"
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Donkey_(Equus_asinus)._Apr_8_2012,_Germany.jpg",
+   "title": "Donkey (Equus asinus). Apr 8 2012, Germany"
   },
   "dragonfly": {
    "author": "Shawn Taylor",
@@ -657,10 +657,10 @@
    "title": "Halichoerus grypus (iNaturalist photo 346978996)"
   },
   "gray_squirrel": {
-   "author": "BirdPhotos.com",
-   "license": "CC BY 4.0",
-   "source": "https://www.inaturalist.org/photos/452280117",
-   "title": "Sciurus carolinensis (iNaturalist photo 452280117)"
+   "author": "Tom Friedel, BirdPhotos.com",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Eastern_Grey_Squirrel.jpg",
+   "title": "Eastern Grey Squirrel"
   },
   "guinea_fowl": {
    "author": "Darren Obbard",
@@ -1114,9 +1114,9 @@
   },
   "rat": {
    "author": "Martin Cooper",
-   "license": "CC BY 4.0",
-   "source": "https://www.inaturalist.org/photos/1937464",
-   "title": "Rattus norvegicus (iNaturalist photo 1937464)"
+   "license": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/m-a-r-t-i-n/16502748592/",
+   "title": "2/115 A Mouse"
   },
   "rattlesnake": {
    "author": "Logan J.L. Bradley",
@@ -1168,9 +1168,9 @@
   },
   "robin": {
    "author": "Judy Gallagher",
-   "license": "CC BY 4.0",
-   "source": "https://www.inaturalist.org/photos/111891996",
-   "title": "Turdus migratorius (iNaturalist photo 111891996)"
+   "license": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/52450054@N04/41357621911/",
+   "title": "American Robin - Turdus migratorius, Veteran's Memorial Park, Woodbridge, Virginia"
   },
   "rooster": {
    "author": "Jonathan Layman",
@@ -1180,9 +1180,9 @@
   },
   "salamander": {
    "author": "Frank Vassen",
-   "license": "CC BY 4.0",
-   "source": "https://www.inaturalist.org/photos/159805189",
-   "title": "Salamandra salamandra (iNaturalist photo 159805189)"
+   "license": "CC BY 2.0",
+   "source": "https://www.flickr.com/photos/42244964@N03/51256920647/",
+   "title": "Feuersalamander (Salamander salamandra), Rocherath, Ostbelgien"
   },
   "scorpion": {
    "author": "Dylan C Thomas",
