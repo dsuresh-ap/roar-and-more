@@ -36,6 +36,8 @@ struct RoarAndMoreApp: App {
                 stage.appBecameActive(phase == .active)
                 #if canImport(UIKit)
                 if phase == .active { AgeSignal.askIfRequired(in: stage.view.window?.rootViewController) }
+                #else
+                if phase == .active { AgeSignal.askIfRequired(in: stage.view.window) }
                 #endif
             }
     }

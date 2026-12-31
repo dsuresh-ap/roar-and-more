@@ -2,7 +2,7 @@
 
 Checked December 27, 2026. This is research, not legal advice.
 The listing text is in [store/listing.md](../store/listing.md), the pictures in `store`.
-The first release is for iPhone and iPad. The Mac version can follow: see the end.
+The first release is for iPhone and iPad. The Mac version follows it: see [the end](#the-mac-version).
 
 ## Legal and policy
 
@@ -30,7 +30,7 @@ The website refused to show our script the other seven photos. Open each and che
 [salamander](https://www.inaturalist.org/photos/159805189).
 
 **Age-signal laws.** From January 1, 2027, California's Digital Age Assurance Act has app developers ask for an age signal when
-an app is downloaded or launched. Texas (SB 2420) has a similar duty. `AgeSignal.swift` asks at launch only where iOS says the
+an app is downloaded or launched. Texas (SB 2420) has a similar duty. `AgeSignal.swift` asks at launch only where the system says the
 law requires it, and throws the answer away. While it asks, iOS covers the app for about a second, a couple of seconds after launch, and
 presses are lost. In the simulator the request ended with "not available", so the question itself has never been seen. This is the same approach as in Chop It, whose
 [release notes](https://github.com/dsuresh-ap/chop-it/blob/main/docs/RELEASE.md) have the sources and the questions for a lawyer.
@@ -101,6 +101,39 @@ For a later upload raise `MARKETING_VERSION`; Xcode raises the build number itse
 
 ## The Mac version
 
-It builds from the same project. Apple's [Kids category](https://developer.apple.com/app-store/categories/) is only on iPhone and
-iPad, so on the Mac it would be listed under Education. It still needs Mac screenshots, a Mac upload and its own review.
-The age signal is only asked on iPhone and iPad, so add it for the Mac first.
+Checked December 31, 2026. It builds from the same project and target. Wait until the iPhone and iPad version is approved: App information is
+shared, so do not change it during that review.
+
+**What is different on the Mac**
+
+| Topic | State |
+|---|---|
+| Category | Apple's [Kids category](https://developer.apple.com/app-store/categories/) is only on iPhone and iPad. The Mac shows Education, which is already the app's category. |
+| Words for children | [Guideline 2.3.8](https://developer.apple.com/app-store/review/guidelines/) does not let an app outside the Kids category say that it is mainly for children. [listing-mac.md](../store/listing-mac.md) leaves that out. The subtitle, "Calm wildlife for toddlers", is shared with iPhone and iPad, so it is a risk. Your decision: see step 3. |
+| Age signal | Asked at launch, as on iPhone and iPad, on macOS 26.4 or later. Apple's [overview](https://developer.apple.com/support/age-assurance) says that California needs macOS 27.3 or later, and that Texas and Brazil are only on iOS and iPadOS. Apple's page for `isEligibleForAgeFeatures` still says that the Mac never requires it, so the app uses `requiredRegulatoryFeatures`, which it also uses on iPhone. |
+| One app for both | Adding the Mac makes a [universal purchase](https://developer.apple.com/help/app-store-connect/create-an-app-record/add-platforms/). **After both are approved, you cannot remove one of them from the app.** |
+
+**Steps**
+
+1. Run the tests on the Mac, with the screen unlocked. The end-to-end tests take over the pointer for a few minutes.
+
+   ```bash
+   xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -destination "platform=macOS" -allowProvisioningUpdates
+   ```
+
+   The Declared Age Range capability needs a provisioning profile on the Mac too. `-allowProvisioningUpdates` lets Xcode make it.
+2. In App Store Connect, open the app, choose Add Platform, then macOS. This makes a macOS version 1.0 and does not change the iOS version.
+3. Decide about the subtitle. To be safe, change it to one without "toddlers", such as "Calm wildlife to see and hear". It changes on iPhone
+   and iPad too, with the next version. Change `store/listing.md` at the same time.
+4. Upload the build. The Mac has its own version and build numbers, so 1.0 is free.
+
+   ```bash
+   ASC_KEY_ID=... ASC_ISSUER_ID=... Tools/upload.sh mac
+   ```
+
+5. On the macOS version page, fill in the text from [store/listing-mac.md](../store/listing-mac.md) and the pictures from
+   `store/screenshots/mac`. Turn off "Sign-in required".
+6. Under Pricing and Availability, leave the iPad app on Apple silicon Macs turned off. The Mac version replaces it.
+7. Install from TestFlight on a Mac. Open a few places, check sounds, names and music, scroll with a mouse and with a trackpad, and use the
+   arrow keys, the space bar and Escape. Turn on VoiceOver and open one place.
+8. Choose the build, then Add for Review.

@@ -34,7 +34,7 @@ xcodebuild test -project "Roar and More.xcodeproj" -scheme "Roar and More" -dest
 | `RoarAndMore/Audio` | Animal recordings, spoken names, background music |
 | `RoarAndMore/Model` | Animals, credits, saved choices, scrolling |
 | `RoarAndMore/Resources` | Photos, sounds, music, font and data |
-| `Support` | Settings for the iPhone and iPad build |
+| `Support` | The Declared Age Range capability, and settings for the iPhone and iPad build |
 | `Tools` | Scripts that make the artwork, the icon, the music and the gentle sounds, import animals, and prepare the App Store release |
 | `store` | App Store text and pictures |
 
