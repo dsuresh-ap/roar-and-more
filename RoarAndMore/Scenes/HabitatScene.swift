@@ -67,8 +67,11 @@ final class HabitatScene: StageScene {
 
     private func addBar() {
         let canopy = TextureStore.shared.canopyStrip(band, height: 40, scale: pixelScale * artScale)
-        addBlock(band.back, top: 0, height: coveredTop - 20, z: 0, to: overlay)
-        addStrip(canopy, height: 52, top: coveredTop - 20 - 40 * artScale + 8, z: 0, to: overlay)
+        // The grid scrolls away under it. One big card stays below it, so there it goes behind, clear of the ring.
+        let parent = isSingle ? childNode(withName: "scenery") ?? overlay : overlay
+        let z: CGFloat = isSingle ? 1 : 0
+        addBlock(band.back, top: 0, height: coveredTop - 20, z: z, to: parent)
+        addStrip(canopy, height: 52, top: coveredTop - 20 - 40 * artScale + 8, z: z, to: parent)
 
         let side = max(16, insets.left + 8)
         let right = max(16, insets.right + 8)
