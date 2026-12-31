@@ -20,6 +20,7 @@ python Tools/make_music.py out.wav                                     # needs n
 python Tools/make_gentle_sounds.py waves.wav out/                      # needs numpy, see the script for waves.wav
 python3 Tools/check_listing.py                                         # App Store text limits, and the two copies of the privacy policy
 Tools/make_screenshots.sh SIMULATOR_ID store/screenshots/FOLDER        # App Store pictures; add "landscape" for iPad
+Tools/make_screenshots.sh mac store/screenshots/mac                    # App Store pictures for the Mac
 ```
 
 ## How it works

@@ -1,5 +1,6 @@
 #if os(macOS)
 import AppKit
+import SpriteKit
 import Testing
 @testable import RoarAndMore
 
@@ -125,6 +126,46 @@ struct MacPlaythroughTests {
         #expect(try #require(element("habitat-ice")).accessibilityPerformPress())
         try await eventually("ice opens") { element("animal-polar_bear") != nil }
         #expect(element("animal-polar_bear")?.accessibilityLabel() == "Polar bear")
+    }
+
+    /// Takes the App Store pictures. Skipped unless Tools/make_screenshots.sh asks for it.
+    @Test(.enabled(if: ProcessInfo.processInfo.environment["STORE_SHOTS"] == "1", "Only for the App Store pictures"))
+    func storePictures() async throws {
+        let before = window.frame
+        defer { window.setFrame(before, display: true) }
+        // The App Store takes 1280 x 800, or twice that from a Retina screen.
+        window.setContentSize(CGSize(width: 1280, height: 800))
+        try await eventually("the scene is resized") { view.bounds.size == CGSize(width: 1280, height: 800) && view.scene?.size == view.bounds.size }
+        try await take("1-world")
+
+        // From the top of the world to the bottom, so it only ever scrolls down.
+        for (habitat, animal, name) in [("jungle", "tiger", "4-jungle"), ("dinosaur", "t_rex", "3-dinosaurs"), ("grassland", "lion", "6-lion"),
+                                        ("farm", "cow", "2-farm"), ("ocean", "dolphin", "5-ocean")] {
+            try await scroll(until: "habitat-\(habitat)")
+            try await click("habitat-\(habitat)")
+            try await eventually("\(habitat) opens") { element("back") != nil }
+            if animal == "lion" { try await click("layout-single") }
+            try await take(name, hearing: "animal-\(animal)")
+            if animal == "lion" { try await click("layout-grid") }
+            try await click("back")
+            try await eventually("home is showing") { element("habitat-\(habitat)") != nil }
+        }
+    }
+
+    /// Waits for the photos to fade in, and for the ring around the animal being heard.
+    private func take(_ name: String, hearing animal: String? = nil) async throws {
+        try await Task.sleep(for: .seconds(1.5))
+        if let animal {
+            try await click(animal)
+            try await Task.sleep(for: .seconds(0.5))
+        }
+        // What SpriteKit draws, without the window's round corners, as the App Store refuses transparency.
+        let scene = try #require(view.scene)
+        let shown = CGRect(x: 0, y: -scene.size.height, width: scene.size.width, height: scene.size.height)
+        let picture = try #require(view.texture(from: scene, crop: shown)).cgImage()
+        let png = try #require(NSBitmapImageRep(cgImage: picture).representation(using: .png, properties: [:]))
+        Attachment.record(png, named: "\(name).png")
+        if let animal { try await click(animal) }
     }
 
     @Test(arguments: [CGSize(width: 420, height: 560), CGSize(width: 1500, height: 820)])
